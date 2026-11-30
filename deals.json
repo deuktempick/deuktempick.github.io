@@ -17,6 +17,147 @@
   },
   "days": [
     {
+      "date": "2026-11-30",
+      "label": "11/30 (월)",
+      "summary": "토스쇼핑 30일 내 최저가·랭킹 1위 5선(최대 94%) · 쿠팡 골드박스·패션특가 5선(최대 79%)",
+      "groups": [
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "오전 10시 회차 · 30일 내 최저가·카테고리 1위 중 할인 큰 것만",
+          "items": [
+            {
+              "brand": "인젝티어",
+              "title": "리버스 에이징 PDRN 듀얼 캡슐 앰플 젤 50ml",
+              "price": 5600,
+              "originPrice": 99000,
+              "discount": 94,
+              "tag": "지금 30일 내 최저가 · 앰플 1위",
+              "rating": 4.4,
+              "reviews": 428,
+              "url": "https://toss.shopping/_m/b2iPXFll",
+              "image": "assets/2026-11-30/thumb/toss-1-pdrn.jpg",
+              "card": "assets/2026-11-30/toss-1-pdrn.png"
+            },
+            {
+              "brand": "아침에좋은빵",
+              "title": "제로슈가 통밀식빵 630g",
+              "price": 3862,
+              "originPrice": 12900,
+              "discount": 70,
+              "tag": "지금 30일 내 최저가 · 식빵 3위",
+              "rating": 4.3,
+              "reviews": 993,
+              "url": "https://toss.shopping/_m/9GySTeM2",
+              "image": "assets/2026-11-30/thumb/toss-2-bread.jpg",
+              "card": "assets/2026-11-30/toss-2-bread.png"
+            },
+            {
+              "brand": "페페브루노",
+              "title": "엑스트라버진 올리브 오일 1L",
+              "price": 12870,
+              "originPrice": 35000,
+              "discount": 63,
+              "tag": "지금 30일 내 최저가 · 올리브유 3위",
+              "rating": 4.7,
+              "reviews": 7360,
+              "url": "https://toss.shopping/_m/dCIOdXHm",
+              "image": "assets/2026-11-30/thumb/toss-3-olive.jpg",
+              "card": "assets/2026-11-30/toss-3-olive.png"
+            },
+            {
+              "brand": "기모 보온 니삭스",
+              "title": "색상 골고루 6종 1세트",
+              "price": 8160,
+              "originPrice": 18900,
+              "discount": 56,
+              "tag": "지금 30일 내 최저가 · 여성무릎양말 1위",
+              "rating": 4.4,
+              "reviews": 2596,
+              "url": "https://toss.shopping/_m/lf699K85",
+              "image": "assets/2026-11-30/thumb/toss-4-knee.jpg",
+              "card": "assets/2026-11-30/toss-4-knee.png"
+            },
+            {
+              "brand": "백년건강",
+              "title": "두번 구운 파래김 40매 65g 1봉",
+              "price": 5690,
+              "originPrice": 10900,
+              "discount": 47,
+              "tag": "생김 3위 · 베스트판매",
+              "rating": 4.5,
+              "reviews": 7504,
+              "url": "https://toss.shopping/_m/3LR72Rc5",
+              "image": "assets/2026-11-30/thumb/toss-5-laver.jpg",
+              "card": "assets/2026-11-30/toss-5-laver.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "오전 10시 회차 · 골드박스·패션특가 중 할인 큰 것만",
+          "items": [
+            {
+              "brand": "스위스톤",
+              "title": "대용량 노트북 백팩 확장형 ST4D18",
+              "price": 20500,
+              "originPrice": 98000,
+              "discount": 79,
+              "tag": "쿠팡 패션특가",
+              "url": "https://link.coupang.com/a/i5zpJbdpyC",
+              "image": "assets/2026-11-30/thumb/cp-1-backpack.jpg",
+              "card": "assets/2026-11-30/cp-1-backpack.png"
+            },
+            {
+              "brand": "모아든",
+              "title": "프리미엄 암막 여행용 숙면 수면안대",
+              "price": 16900,
+              "originPrice": 76900,
+              "discount": 78,
+              "tag": "쿠팡 패션특가",
+              "url": "https://link.coupang.com/a/i5zt0E6jam",
+              "image": "assets/2026-11-30/thumb/cp-2-eyemask.jpg",
+              "card": "assets/2026-11-30/cp-2-eyemask.png"
+            },
+            {
+              "brand": "키루에",
+              "title": "대용량 화장품 정리함 화장대 정리함",
+              "price": 19900,
+              "originPrice": 58500,
+              "discount": 66,
+              "tag": "쿠팡 골드박스",
+              "url": "https://link.coupang.com/a/i5zvEpTJ5E",
+              "image": "assets/2026-11-30/thumb/cp-3-organizer.jpg",
+              "card": "assets/2026-11-30/cp-3-organizer.png"
+            },
+            {
+              "brand": "타이탄워크",
+              "title": "에어홀 안면 방한마스크 김서림방지 기모",
+              "price": 20500,
+              "originPrice": 42700,
+              "discount": 52,
+              "tag": "쿠팡 골드박스",
+              "url": "https://link.coupang.com/a/i5zwV6l60y",
+              "image": "assets/2026-11-30/thumb/cp-4-mask.jpg",
+              "card": "assets/2026-11-30/cp-4-mask.png"
+            },
+            {
+              "brand": "에이지투웨니스",
+              "title": "샤이닝 드롭 에디션 에센스 커버팩트",
+              "price": 24090,
+              "originPrice": 44600,
+              "discount": 46,
+              "tag": "쿠팡 골드박스",
+              "url": "https://link.coupang.com/a/i5zyn1vyLI",
+              "image": "assets/2026-11-30/thumb/cp-5-essence.jpg",
+              "card": "assets/2026-11-30/cp-5-essence.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "label": "11/28 (토)",
       "summary": "토스쇼핑 선착순특가·30일 최저가 15선 · 쿠팡 겨울 패션·골드박스 특가 15선 (오전 10시 · 점심 13시 · 저녁 20시)",
