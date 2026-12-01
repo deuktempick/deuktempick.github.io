@@ -17,6 +17,147 @@
   },
   "days": [
     {
+      "date": "2026-12-01",
+      "label": "12/01 (화)",
+      "summary": "토스쇼핑 30일 최저가·랭킹 5선(최대 86%) · 쿠팡 골드박스 5선(최대 74%)",
+      "groups": [
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "오전 10시 회차 · 30일 내 최저가·카테고리 인기 상품 중 할인 큰 것만",
+          "items": [
+            {
+              "brand": "레이데이",
+              "title": "히알루로닉 수분크림 100ml",
+              "price": 5300,
+              "originPrice": 39000,
+              "discount": 86,
+              "tag": "지금 30일 내 최저가 · 데이크림 17위",
+              "rating": 4.5,
+              "reviews": 640,
+              "url": "https://toss.shopping/_m/bIGazd6o",
+              "image": "assets/2026-12-01/thumb/toss-1-cream.jpg",
+              "card": "assets/2026-12-01/toss-1-cream.png"
+            },
+            {
+              "brand": "아이제나흐",
+              "title": "스테넬 양면 도마 260x365mm",
+              "price": 9110,
+              "originPrice": 39900,
+              "discount": 77,
+              "tag": "지금 30일 내 최저가",
+              "rating": 4.6,
+              "reviews": 454,
+              "url": "https://toss.shopping/_m/HSow4tAr",
+              "image": "assets/2026-12-01/thumb/toss-2-board.jpg",
+              "card": "assets/2026-12-01/toss-2-board.png"
+            },
+            {
+              "brand": "익스트림",
+              "title": "슬림쉐이크 그레인 45g 7포",
+              "price": 9900,
+              "originPrice": 35000,
+              "discount": 71,
+              "tag": "오늘의 특가",
+              "rating": 4.8,
+              "reviews": 1258,
+              "url": "https://toss.shopping/_m/n9nRNzWc",
+              "image": "assets/2026-12-01/thumb/toss-3-shake.jpg",
+              "card": "assets/2026-12-01/toss-3-shake.png"
+            },
+            {
+              "brand": "장갑형 손핫팩",
+              "title": "오리 2개입 20세트",
+              "price": 8300,
+              "originPrice": 22000,
+              "discount": 62,
+              "tag": "지금 30일 내 최저가 · 겨울 필수템",
+              "rating": 4.2,
+              "reviews": 110,
+              "url": "https://toss.shopping/_m/B7t4reqg",
+              "image": "assets/2026-12-01/thumb/toss-4-hotpack.jpg",
+              "card": "assets/2026-12-01/toss-4-hotpack.png"
+            },
+            {
+              "brand": "이든농수산",
+              "title": "자숙 연지홍게 8kg 1박스",
+              "price": 18830,
+              "originPrice": 45000,
+              "discount": 58,
+              "tag": "지금 30일 내 최저가",
+              "rating": 4.0,
+              "reviews": 1177,
+              "url": "https://toss.shopping/_m/766pyFat",
+              "image": "assets/2026-12-01/thumb/toss-5-crab.jpg",
+              "card": "assets/2026-12-01/toss-5-crab.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "오전 10시 회차 · 골드박스 중 할인 큰 것만",
+          "items": [
+            {
+              "brand": "뉴에라",
+              "title": "아동용 MLB 빅로고 후디 샌프란시스코",
+              "price": 19900,
+              "originPrice": 79000,
+              "discount": 74,
+              "tag": "쿠팡 골드박스",
+              "url": "https://link.coupang.com/a/i7d4XO8vSe",
+              "image": "assets/2026-12-01/thumb/cp-1-hoodie.jpg",
+              "card": "assets/2026-12-01/cp-1-hoodie.png"
+            },
+            {
+              "brand": "퍼실",
+              "title": "딥클린 초미세세탁 라벤더젤 1.8L",
+              "price": 7160,
+              "originPrice": 21200,
+              "discount": 66,
+              "tag": "쿠팡 골드박스",
+              "url": "https://link.coupang.com/a/i7d2YiLObk",
+              "image": "assets/2026-12-01/thumb/cp-2-persil.jpg",
+              "card": "assets/2026-12-01/cp-2-persil.png"
+            },
+            {
+              "brand": "이니스프리",
+              "title": "그린티 씨드 히알루론산 세럼 세트",
+              "price": 11600,
+              "originPrice": 31000,
+              "discount": 62,
+              "tag": "쿠팡 골드박스",
+              "url": "https://link.coupang.com/a/i7d6pF1YGq",
+              "image": "assets/2026-12-01/thumb/cp-3-innisfree.jpg",
+              "card": "assets/2026-12-01/cp-3-innisfree.png"
+            },
+            {
+              "brand": "칼자이스",
+              "title": "렌즈 와이프 클리너 100개",
+              "price": 5880,
+              "originPrice": 13000,
+              "discount": 54,
+              "tag": "쿠팡 골드박스",
+              "url": "https://link.coupang.com/a/i7d8GYRzfE",
+              "image": "assets/2026-12-01/thumb/cp-4-zeiss.jpg",
+              "card": "assets/2026-12-01/cp-4-zeiss.png"
+            },
+            {
+              "brand": "CJ제일제당",
+              "title": "100% 통고구마 간식 10p 300g",
+              "price": 12900,
+              "originPrice": 22900,
+              "discount": 43,
+              "tag": "쿠팡 골드박스",
+              "url": "https://link.coupang.com/a/i7ebwn69Js",
+              "image": "assets/2026-12-01/thumb/cp-5-goguma.jpg",
+              "card": "assets/2026-12-01/cp-5-goguma.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "label": "11/30 (월)",
       "summary": "토스쇼핑 30일 내 최저가·랭킹 1위 5선(최대 94%) · 쿠팡 골드박스·패션특가 5선(최대 79%)",
