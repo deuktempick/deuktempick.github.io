@@ -17,6 +17,147 @@
   },
   "days": [
     {
+      "date": "2026-12-02",
+      "label": "12/02 (수)",
+      "summary": "토스쇼핑 30일 최저가·하루특가 5선(최대 96%) · 쿠팡 골드박스·할인 특가 5선(최대 85%)",
+      "groups": [
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "오전 10시 회차 · 하루특가·BEST·최저가 상품 중 할인 큰 생필품만",
+          "items": [
+            {
+              "brand": "바른",
+              "title": "무선 제로 슬림 핸디 청소기 F_H_268",
+              "price": 9570,
+              "originPrice": 299000,
+              "discount": 96,
+              "tag": "최저가 보상 · 지금 30일 내 최저가",
+              "rating": 3.7,
+              "reviews": 577,
+              "url": "https://toss.shopping/_m/DF39Q5MA",
+              "image": "assets/2026-12-02/thumb/toss-1-vacuum.jpg",
+              "card": "assets/2026-12-02/toss-1-vacuum.png"
+            },
+            {
+              "brand": "클라메딕",
+              "title": "스킨온 뷰티디바이스 KOR-SKO2701W",
+              "price": 13900,
+              "originPrice": 139000,
+              "discount": 90,
+              "tag": "오늘만 하루특가",
+              "rating": 4.5,
+              "reviews": 746,
+              "url": "https://toss.shopping/_m/ZJfWPZ2s",
+              "image": "assets/2026-12-02/thumb/toss-2-beauty.jpg",
+              "card": "assets/2026-12-02/toss-2-beauty.png"
+            },
+            {
+              "brand": "대상",
+              "title": "루테인 플러스 30캡슐, 6박스",
+              "price": 13900,
+              "originPrice": 120000,
+              "discount": 88,
+              "tag": "기간한정 특가",
+              "rating": 4.6,
+              "reviews": 6885,
+              "url": "https://toss.shopping/_m/JyzcSkua",
+              "image": "assets/2026-12-02/thumb/toss-3-lutein.jpg",
+              "card": "assets/2026-12-02/toss-3-lutein.png"
+            },
+            {
+              "brand": "클라",
+              "title": "듀얼 울트라 클린 캡슐세제 100개입 3개",
+              "price": 13230,
+              "originPrice": 60000,
+              "discount": 77,
+              "tag": "지금 30일 내 최저가",
+              "rating": 4.8,
+              "reviews": 147,
+              "url": "https://toss.shopping/_m/3TBhKtK8",
+              "image": "assets/2026-12-02/thumb/toss-4-capsule.jpg",
+              "card": "assets/2026-12-02/toss-4-capsule.png"
+            },
+            {
+              "brand": "푸릇담",
+              "title": "젊은농부 양배추즙 100ml, 30팩",
+              "price": 7900,
+              "originPrice": 33600,
+              "discount": 76,
+              "tag": "지금 30일 내 최저가",
+              "rating": 4.7,
+              "reviews": 13029,
+              "url": "https://toss.shopping/_m/TfGb55xp",
+              "image": "assets/2026-12-02/thumb/toss-5-cabbage.jpg",
+              "card": "assets/2026-12-02/toss-5-cabbage.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "오전 10시 회차 · 골드박스·할인율 상위 특가 5선",
+          "items": [
+            {
+              "brand": "라세르",
+              "title": "겨울 방한 기모 바라클라바",
+              "price": 9800,
+              "originPrice": 65000,
+              "discount": 85,
+              "tag": "쿠팡 패션 특가",
+              "url": "https://link.coupang.com/a/i8SSvnmQRE",
+              "image": "assets/2026-12-02/thumb/cp-1-balaclava.jpg",
+              "card": "assets/2026-12-02/cp-1-balaclava.png"
+            },
+            {
+              "brand": "THOUSTA",
+              "title": "1500W 미니 온풍기 3단계 온도조절",
+              "price": 35900,
+              "originPrice": 119900,
+              "discount": 70,
+              "tag": "할인율 높은 상품",
+              "url": "https://link.coupang.com/a/i8SUZPqo0a",
+              "image": "assets/2026-12-02/thumb/cp-2-heater.jpg",
+              "card": "assets/2026-12-02/cp-2-heater.png"
+            },
+            {
+              "brand": "깨끗한나라",
+              "title": "벚꽃 로맨틱 3겹 롤화장지 27m 30개입",
+              "price": 11990,
+              "originPrice": 29900,
+              "discount": 59,
+              "tag": "쿠팡 골드박스",
+              "url": "https://link.coupang.com/a/i8SXDMwOey",
+              "image": "assets/2026-12-02/thumb/cp-3-tissue.jpg",
+              "card": "assets/2026-12-02/cp-3-tissue.png"
+            },
+            {
+              "brand": "하늬홈",
+              "title": "원터치 계량 밀폐 쌀통, 크림화이트",
+              "price": 11900,
+              "originPrice": 38900,
+              "discount": 69,
+              "tag": "할인율 높은 상품",
+              "url": "https://link.coupang.com/a/i8S0nlfrpY",
+              "image": "assets/2026-12-02/thumb/cp-4-ricetank.jpg",
+              "card": "assets/2026-12-02/cp-4-ricetank.png"
+            },
+            {
+              "brand": "제철담음",
+              "title": "제주 타이벡 고당도 감귤 3kg 로얄과",
+              "price": 8900,
+              "originPrice": 30000,
+              "discount": 70,
+              "tag": "깜짝초특가",
+              "url": "https://link.coupang.com/a/i8S3dhGFFY",
+              "image": "assets/2026-12-02/thumb/cp-5-tangerine.jpg",
+              "card": "assets/2026-12-02/cp-5-tangerine.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "label": "12/01 (화)",
       "summary": "토스쇼핑 30일 최저가·랭킹 5선(최대 86%) · 쿠팡 골드박스 5선(최대 74%)",
