@@ -17,6 +17,157 @@
   },
   "days": [
     {
+      "date": "2026-12-03",
+      "label": "12/03 (목)",
+      "summary": "토스쇼핑·쿠팡 오늘의 특가 5선씩 (최대 89%)",
+      "groups": [
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "오전 10시 회차 · 풋크림 1위·물티슈·키친타월·감귤·반찬 특가",
+          "items": [
+            {
+              "brand": "설수련",
+              "title": "우레아 풋세럼 100g, 3개",
+              "price": 6240,
+              "originPrice": 60000,
+              "discount": 89,
+              "tag": "풋크림 1위 · 선착순특가",
+              "rating": 4.6,
+              "reviews": 636,
+              "url": "https://toss.shopping/_m/B0xdREsg",
+              "image": "assets/2026-12-03/thumb/toss-1-footserum.jpg",
+              "card": "assets/2026-12-03/toss-1-footserum.png"
+            },
+            {
+              "brand": "리벤스",
+              "title": "로얄플러스 물티슈 70매, 10팩",
+              "price": 8800,
+              "originPrice": 30900,
+              "discount": 71,
+              "tag": "물티슈 4위 · 선착순특가",
+              "rating": 4.8,
+              "reviews": 4351,
+              "url": "https://toss.shopping/_m/7LMvzHs6",
+              "image": "assets/2026-12-03/thumb/toss-2-wipes.jpg",
+              "card": "assets/2026-12-03/toss-2-wipes.png"
+            },
+            {
+              "brand": "베라",
+              "title": "무해력 4ZERO 키친타월 100매, 18팩",
+              "price": 10900,
+              "originPrice": 38000,
+              "discount": 71,
+              "tag": "선착순특가 · 30일 최저가",
+              "rating": 4.8,
+              "reviews": 2045,
+              "url": "https://toss.shopping/_m/xlMSfi7k",
+              "image": "assets/2026-12-03/thumb/toss-3-towel.jpg",
+              "card": "assets/2026-12-03/toss-3-towel.png"
+            },
+            {
+              "brand": "서귀포",
+              "title": "조생 감귤 최고 15Brix, 10kg",
+              "price": 11800,
+              "originPrice": 40000,
+              "discount": 70,
+              "tag": "귤 1위 · 최대할인가",
+              "rating": 4.3,
+              "reviews": 3183,
+              "url": "https://toss.shopping/_m/31bHhI28",
+              "image": "assets/2026-12-03/thumb/toss-4-tangerine.jpg",
+              "card": "assets/2026-12-03/toss-4-tangerine.png"
+            },
+            {
+              "brand": "해성물산",
+              "title": "서리태 콩조림 1kg",
+              "price": 4500,
+              "originPrice": 11050,
+              "discount": 59,
+              "tag": "조림반찬 4위",
+              "rating": 4.4,
+              "reviews": 1553,
+              "url": "https://toss.shopping/_m/jlYIZaFr",
+              "image": "assets/2026-12-03/thumb/toss-5-beans.jpg",
+              "card": "assets/2026-12-03/toss-5-beans.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "오전 10시 회차 · 오늘의특가 인기 할인 상품",
+          "items": [
+            {
+              "brand": "테이크얼라이브",
+              "title": "망고 멸균 200ml, 24개",
+              "price": 7900,
+              "originPrice": 36000,
+              "discount": 78,
+              "tag": "오늘의특가 · 리뷰 3.7만",
+              "rating": 5.0,
+              "reviews": 37128,
+              "url": "https://link.coupang.com/a/jaycReNk0y",
+              "image": "assets/2026-12-03/thumb/cp-1-mango.jpg",
+              "card": "assets/2026-12-03/cp-1-mango.png"
+            },
+            {
+              "brand": "베르빅",
+              "title": "겨울 방한 바라클라바 1+1, 2개",
+              "price": 11100,
+              "originPrice": 49800,
+              "discount": 77,
+              "tag": "오늘의특가 · 겨울 방한",
+              "rating": 5.0,
+              "reviews": 206,
+              "url": "https://link.coupang.com/a/jaydSt5reC",
+              "image": "assets/2026-12-03/thumb/cp-2-balaclava.jpg",
+              "card": "assets/2026-12-03/cp-2-balaclava.png"
+            },
+            {
+              "brand": "동원",
+              "title": "순백 보리차 500ml, 20개",
+              "price": 11800,
+              "originPrice": 48000,
+              "discount": 75,
+              "tag": "오늘의특가 · 리뷰 4.5만",
+              "rating": 5.0,
+              "reviews": 45949,
+              "url": "https://link.coupang.com/a/jayeOx4zTg",
+              "image": "assets/2026-12-03/thumb/cp-3-barley.jpg",
+              "card": "assets/2026-12-03/cp-3-barley.png"
+            },
+            {
+              "brand": "케라시스",
+              "title": "퍼퓸 샴푸 1L + 린스 1L 세트",
+              "price": 10900,
+              "originPrice": 23000,
+              "discount": 52,
+              "tag": "오늘의특가 · 오늘 도착",
+              "rating": 5.0,
+              "reviews": 3443,
+              "url": "https://link.coupang.com/a/jayfRGhumG",
+              "image": "assets/2026-12-03/thumb/cp-4-shampoo.jpg",
+              "card": "assets/2026-12-03/cp-4-shampoo.png"
+            },
+            {
+              "brand": "페리오",
+              "title": "토탈7프로 치약 120g, 3개",
+              "price": 6450,
+              "originPrice": 12900,
+              "discount": 50,
+              "tag": "오늘의특가 · 리뷰 2.3만",
+              "rating": 5.0,
+              "reviews": 23426,
+              "url": "https://link.coupang.com/a/jayhCHnPEW",
+              "image": "assets/2026-12-03/thumb/cp-5-toothpaste.jpg",
+              "card": "assets/2026-12-03/cp-5-toothpaste.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "label": "12/02 (수)",
       "summary": "토스쇼핑 30일 최저가·하루특가 5선(최대 96%) · 쿠팡 골드박스·할인 특가 5선(최대 85%)",
