@@ -17,6 +17,147 @@
   },
   "days": [
     {
+      "date": "2026-12-04",
+      "label": "12/04 (금)",
+      "summary": "토스쇼핑 하루특가·랭킹 5선(최대 88%) · 쿠팡 골드박스 특가 5선(최대 68%)",
+      "groups": [
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "쉐어링크 랭킹·오늘만 하루특가에서 할인 큰 상품만",
+          "items": [
+            {
+              "brand": "노르디쿡",
+              "title": "IH 무쇠팬 28cm, 뒤집개 세트",
+              "price": 11580,
+              "originPrice": 99000,
+              "discount": 88,
+              "tag": "무쇠팬 랭킹 3위",
+              "rating": 4.5,
+              "reviews": 6189,
+              "url": "https://toss.shopping/_m/X8cDACKB",
+              "image": "assets/2026-12-04/thumb/toss-1-pan.jpg",
+              "card": "assets/2026-12-04/toss-1-pan.png"
+            },
+            {
+              "brand": "수뜰리에",
+              "title": "클린 퍼퓸 포밍 핸드 워시 블랑쉬향, 510ml, 2개",
+              "price": 5990,
+              "originPrice": 39600,
+              "discount": 84,
+              "tag": "핸드워시 랭킹 4위",
+              "rating": 4.8,
+              "reviews": 15229,
+              "url": "https://toss.shopping/_m/vHgWNmOm",
+              "image": "assets/2026-12-04/thumb/toss-2-handwash.jpg",
+              "card": "assets/2026-12-04/toss-2-handwash.png"
+            },
+            {
+              "brand": "셰프초이스",
+              "title": "한입 너비아니, 750g",
+              "price": 7500,
+              "originPrice": 14900,
+              "discount": 49,
+              "tag": "간편식 랭킹 6위",
+              "rating": 4.8,
+              "reviews": 3215,
+              "url": "https://toss.shopping/_m/HRA1Ociz",
+              "image": "assets/2026-12-04/thumb/toss-3-niabini.jpg",
+              "card": "assets/2026-12-04/toss-3-niabini.png"
+            },
+            {
+              "brand": "스파클",
+              "title": "생수 무라벨, 500ml, 40병",
+              "price": 6360,
+              "originPrice": 12000,
+              "discount": 47,
+              "tag": "선착순특가 · 국산생수 1위",
+              "rating": 4.8,
+              "reviews": 15302,
+              "url": "https://toss.shopping/_m/NcAzp7cu",
+              "image": "assets/2026-12-04/thumb/toss-4-water.jpg",
+              "card": "assets/2026-12-04/toss-4-water.png"
+            },
+            {
+              "brand": "후디스",
+              "title": "무가당 플레인 그릭요거트, 400g, 2개",
+              "price": 6980,
+              "originPrice": 12800,
+              "discount": 45,
+              "tag": "최대할인가",
+              "rating": 4.7,
+              "reviews": 4796,
+              "url": "https://toss.shopping/_m/B9vLjwZs",
+              "image": "assets/2026-12-04/thumb/toss-5-yogurt.jpg",
+              "card": "assets/2026-12-04/toss-5-yogurt.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "골드박스 오늘의 특가에서 할인율 높은 생활용품만",
+          "items": [
+            {
+              "brand": "맛선생",
+              "title": "멸치·디포리 국물내기 한알 40개입, 160g, 2개",
+              "price": 9730,
+              "originPrice": 31360,
+              "discount": 68,
+              "tag": "오늘의특가",
+              "url": "https://link.coupang.com/a/jcc8zLabGo",
+              "image": "assets/2026-12-04/thumb/cp-1-myeolchi.jpg",
+              "card": "assets/2026-12-04/cp-1-myeolchi.png"
+            },
+            {
+              "brand": "제이엠솔루션",
+              "title": "탄력 수분 미백 앰플 마스크 10p + 세라마이드 10p + 비타C 10p 세트",
+              "price": 13900,
+              "originPrice": 41900,
+              "discount": 66,
+              "tag": "오늘의특가",
+              "url": "https://link.coupang.com/a/jcddP8rkwT",
+              "image": "assets/2026-12-04/thumb/cp-2-mask.jpg",
+              "card": "assets/2026-12-04/cp-2-mask.png"
+            },
+            {
+              "brand": "키루에",
+              "title": "폴딩 수납장 리빙박스 4단, 투명",
+              "price": 29900,
+              "originPrice": 70000,
+              "discount": 57,
+              "tag": "오늘의특가",
+              "url": "https://link.coupang.com/a/jcdbnD2MP6",
+              "image": "assets/2026-12-04/thumb/cp-3-organizer.jpg",
+              "card": "assets/2026-12-04/cp-3-organizer.png"
+            },
+            {
+              "brand": "웰티움",
+              "title": "고급의류 니트 보풀변형 방지 세탁망, 2개",
+              "price": 8680,
+              "originPrice": 19800,
+              "discount": 56,
+              "tag": "오늘의특가",
+              "url": "https://link.coupang.com/a/jcdcIZF56y",
+              "image": "assets/2026-12-04/thumb/cp-4-washbag.jpg",
+              "card": "assets/2026-12-04/cp-4-washbag.png"
+            },
+            {
+              "brand": "쟈니베어",
+              "title": "군인핫팩 특대형 180g, 30개",
+              "price": 11180,
+              "originPrice": 25140,
+              "discount": 55,
+              "tag": "오늘의특가",
+              "url": "https://link.coupang.com/a/jcc94UqP80",
+              "image": "assets/2026-12-04/thumb/cp-5-hotpack.jpg",
+              "card": "assets/2026-12-04/cp-5-hotpack.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "label": "12/03 (목)",
       "summary": "토스쇼핑·쿠팡 오늘의 특가 5선씩 (최대 89%)",
