@@ -19,12 +19,12 @@
     {
       "date": "2026-12-04",
       "label": "12/04 (금)",
-      "summary": "토스쇼핑 하루특가·랭킹 5선(최대 88%) · 쿠팡 골드박스 특가 5선(최대 68%)",
+      "summary": "토스쇼핑 하루특가·랭킹 10선(최대 88%) · 쿠팡 골드박스 특가 10선(최대 80%)",
       "groups": [
         {
           "platform": "toss",
           "platformName": "토스쇼핑",
-          "note": "쉐어링크 랭킹·오늘만 하루특가에서 할인 큰 상품만",
+          "note": "쉐어링크 랭킹·오늘만 하루특가에서 할인 큰 상품만 (10시·13시 회차)",
           "items": [
             {
               "brand": "노르디쿡",
@@ -90,13 +90,78 @@
               "url": "https://toss.shopping/_m/B9vLjwZs",
               "image": "assets/2026-12-04/thumb/toss-5-yogurt.jpg",
               "card": "assets/2026-12-04/toss-5-yogurt.png"
+            },
+            {
+              "brand": "포켓몬",
+              "title": "30주년 셀레브레이션 카드, 2팩",
+              "price": 19600,
+              "originPrice": 77800,
+              "discount": 74,
+              "tag": "수집카드 랭킹 2위",
+              "rating": 4.9,
+              "reviews": 76,
+              "url": "https://toss.shopping/_m/NCSW6btA",
+              "image": "assets/2026-12-04/thumb/toss-1-pokemon.jpg",
+              "card": "assets/2026-12-04/toss-1-pokemon.png"
+            },
+            {
+              "brand": "페페브루노",
+              "title": "엑스트라버진 올리브 오일, 1L, 2개",
+              "price": 22900,
+              "originPrice": 70000,
+              "discount": 67,
+              "tag": "지금 30일 내 최저가",
+              "rating": 4.8,
+              "reviews": 2630,
+              "url": "https://toss.shopping/_m/L3QppSc",
+              "image": "assets/2026-12-04/thumb/toss-2-olive.jpg",
+              "card": "assets/2026-12-04/toss-2-olive.png"
+            },
+            {
+              "brand": "팬택",
+              "title": "파스텔 초고속 45W C to C 케이블 세트, 3개입",
+              "price": 7150,
+              "originPrice": 16900,
+              "discount": 57,
+              "tag": "충전케이블 랭킹 1위",
+              "rating": 4.7,
+              "reviews": 1380,
+              "url": "https://toss.shopping/_m/HksRuFqg",
+              "image": "assets/2026-12-04/thumb/toss-3-cable.jpg",
+              "card": "assets/2026-12-04/toss-3-cable.png"
+            },
+            {
+              "brand": "클리어",
+              "title": "미용티슈, 2겹, 300매, 6개",
+              "price": 6900,
+              "originPrice": 14900,
+              "discount": 53,
+              "tag": "미용티슈 랭킹 3위",
+              "rating": 4.6,
+              "reviews": 6299,
+              "url": "https://toss.shopping/_m/H0ZGw939",
+              "image": "assets/2026-12-04/thumb/toss-4-tissue.jpg",
+              "card": "assets/2026-12-04/toss-4-tissue.png"
+            },
+            {
+              "brand": "G7",
+              "title": "퓨어블랙 커피, 2g, 200개입",
+              "price": 26900,
+              "originPrice": 45000,
+              "discount": 40,
+              "tag": "토스쇼핑 하루특가",
+              "rating": 4.7,
+              "reviews": 1379,
+              "url": "https://toss.shopping/_m/tLefRQrv",
+              "image": "assets/2026-12-04/thumb/toss-5-coffee.jpg",
+              "card": "assets/2026-12-04/toss-5-coffee.png"
             }
           ]
         },
         {
           "platform": "coupang",
           "platformName": "쿠팡",
-          "note": "골드박스 오늘의 특가에서 할인율 높은 생활용품만",
+          "note": "골드박스 오늘의 특가에서 할인율 높은 생활용품만 (10시·13시 회차)",
           "items": [
             {
               "brand": "맛선생",
@@ -152,6 +217,61 @@
               "url": "https://link.coupang.com/a/jcc94UqP80",
               "image": "assets/2026-12-04/thumb/cp-5-hotpack.jpg",
               "card": "assets/2026-12-04/cp-5-hotpack.png"
+            },
+            {
+              "brand": "NIUFLY",
+              "title": "다회용 슬라이더 지퍼백, 1세트, 50개, 혼합",
+              "price": 8900,
+              "originPrice": 45500,
+              "discount": 80,
+              "tag": "오늘의특가",
+              "url": "https://link.coupang.com/a/jcpqdEt6BM",
+              "image": "assets/2026-12-04/thumb/cp-1-zipper.jpg",
+              "card": "assets/2026-12-04/cp-1-zipper.png"
+            },
+            {
+              "brand": "테팔",
+              "title": "인덕션 매직핸즈 스테인리스 컬렉션 프라이팬 3종 세트",
+              "price": 49880,
+              "originPrice": 201000,
+              "discount": 75,
+              "tag": "오늘의특가",
+              "url": "https://link.coupang.com/a/jcprjq3ztA",
+              "image": "assets/2026-12-04/thumb/cp-2-tefal.jpg",
+              "card": "assets/2026-12-04/cp-2-tefal.png"
+            },
+            {
+              "brand": "삭피엔스",
+              "title": "무압박 양말 8켤레 세트",
+              "price": 10980,
+              "originPrice": 25900,
+              "discount": 57,
+              "tag": "오늘의특가",
+              "url": "https://link.coupang.com/a/jcpsqqoEG4",
+              "image": "assets/2026-12-04/thumb/cp-3-socks.jpg",
+              "card": "assets/2026-12-04/cp-3-socks.png"
+            },
+            {
+              "brand": "아베나",
+              "title": "프레쉬그립 비닐장갑 플렉스, 500개입, 2개",
+              "price": 11800,
+              "originPrice": 23400,
+              "discount": 49,
+              "tag": "오늘의특가",
+              "url": "https://link.coupang.com/a/jcptBU7FBs",
+              "image": "assets/2026-12-04/thumb/cp-4-gloves.jpg",
+              "card": "assets/2026-12-04/cp-4-gloves.png"
+            },
+            {
+              "brand": "쿠팡 베이직",
+              "title": "천연펄프 3겹 롤 화장지, 30m, 30개입",
+              "price": 10990,
+              "originPrice": 18900,
+              "discount": 41,
+              "tag": "오늘의특가",
+              "url": "https://link.coupang.com/a/jcpuGnwTJY",
+              "image": "assets/2026-12-04/thumb/cp-5-tissue.jpg",
+              "card": "assets/2026-12-04/cp-5-tissue.png"
             }
           ]
         }
