@@ -17,6 +17,157 @@
   },
   "days": [
     {
+      "date": "2026-12-05",
+      "label": "12/05 (토)",
+      "summary": "토스쇼핑 랭킹·하루특가 5선(최대 79%) · 쿠팡 할인율 상위 5선(최대 84%)",
+      "groups": [
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "베스트 랭킹·오늘만 하루특가·인기 급상승에서 할인 큰 상품만 (10시 회차)",
+          "items": [
+            {
+              "brand": "이장네푸드",
+              "title": "전통압착 통참깨 참기름, 350ml, 2개",
+              "price": 9900,
+              "originPrice": 48600,
+              "discount": 79,
+              "tag": "참기름 랭킹 2위",
+              "rating": 4.6,
+              "reviews": 2938,
+              "url": "https://toss.shopping/_m/HQAO81B6",
+              "image": "assets/2026-12-05/thumb/toss-1-sesameoil.jpg",
+              "card": "assets/2026-12-05/toss-1-sesameoil.png"
+            },
+            {
+              "brand": "피죤",
+              "title": "무균무때 뿌리는 락스세제, 500ml, 4개",
+              "price": 7900,
+              "originPrice": 25900,
+              "discount": 69,
+              "tag": "욕실세정제 1위",
+              "rating": 4.6,
+              "reviews": 1998,
+              "url": "https://toss.shopping/_m/JhCpq1ja",
+              "image": "assets/2026-12-05/thumb/toss-2-bleach.jpg",
+              "card": "assets/2026-12-05/toss-2-bleach.png"
+            },
+            {
+              "brand": "일동후디스",
+              "title": "하이뮨 프로틴 밸런스 액티브, 250ml, 18개입",
+              "price": 19900,
+              "originPrice": 55800,
+              "discount": 64,
+              "tag": "지금 30일 내 최저가",
+              "rating": 5.0,
+              "reviews": 7,
+              "url": "https://toss.shopping/_m/HQiQrCP7",
+              "image": "assets/2026-12-05/thumb/toss-3-highmun.jpg",
+              "card": "assets/2026-12-05/toss-3-highmun.png"
+            },
+            {
+              "brand": "맥스앤맥스",
+              "title": "이지밀 데일리 혼합 식기세트",
+              "price": 8390,
+              "originPrice": 22900,
+              "discount": 63,
+              "tag": "식기세트 1위",
+              "rating": 4.5,
+              "reviews": 811,
+              "url": "https://toss.shopping/_m/7hSxRVQc",
+              "image": "assets/2026-12-05/thumb/toss-4-tableware.jpg",
+              "card": "assets/2026-12-05/toss-4-tableware.png"
+            },
+            {
+              "brand": "랩포트",
+              "title": "듀얼 분사 무선 미니 가습기, 400ml",
+              "price": 7340,
+              "originPrice": 19800,
+              "discount": 62,
+              "tag": "지금 30일 내 최저가",
+              "rating": 4.5,
+              "reviews": 146,
+              "url": "https://toss.shopping/_m/vh3fToN2",
+              "image": "assets/2026-12-05/thumb/toss-5-humidifier.jpg",
+              "card": "assets/2026-12-05/toss-5-humidifier.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "골드박스·할인율 상위 특가에서 가성비 상품만 (10시 회차)",
+          "items": [
+            {
+              "brand": "이노벨런스",
+              "title": "기능성 아치 쿠션 깔창",
+              "price": 9800,
+              "originPrice": 60000,
+              "discount": 84,
+              "tag": "할인율 상위",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jdRl1UiWLk",
+              "image": "assets/2026-12-05/thumb/cp-1-insole.jpg",
+              "card": "assets/2026-12-05/cp-1-insole.png"
+            },
+            {
+              "brand": "온더프",
+              "title": "부드러운 양면 극세사 대형 담요",
+              "price": 7400,
+              "originPrice": 24700,
+              "discount": 70,
+              "tag": "할인율 상위",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jdRoakWZq0",
+              "image": "assets/2026-12-05/thumb/cp-2-blanket.jpg",
+              "card": "assets/2026-12-05/cp-2-blanket.png"
+            },
+            {
+              "brand": "에너딕",
+              "title": "6중날 무선 보풀제거기, 화이트",
+              "price": 11900,
+              "originPrice": 39900,
+              "discount": 70,
+              "tag": "할인율 상위",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jdRr1tItEW",
+              "image": "assets/2026-12-05/thumb/cp-3-lintremover.jpg",
+              "card": "assets/2026-12-05/cp-3-lintremover.png"
+            },
+            {
+              "brand": "나주햇",
+              "title": "고당도 신고배, 1박스, 5kg",
+              "price": 15370,
+              "originPrice": 50000,
+              "discount": 69,
+              "tag": "할인율 상위",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jdRqprD1Vc",
+              "image": "assets/2026-12-05/thumb/cp-4-pear.jpg",
+              "card": "assets/2026-12-05/cp-4-pear.png"
+            },
+            {
+              "brand": "스너글",
+              "title": "초고농축 섬유유연제 허거블 코튼, 4L",
+              "price": 12750,
+              "originPrice": 24900,
+              "discount": 48,
+              "tag": "골드박스",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jdRkiEKh2q",
+              "image": "assets/2026-12-05/thumb/cp-5-fabricsoft.jpg",
+              "card": "assets/2026-12-05/cp-5-fabricsoft.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "label": "12/04 (금)",
       "summary": "토스쇼핑 하루특가·랭킹 10선(최대 88%) · 쿠팡 골드박스 특가 10선(최대 80%)",
