@@ -19,12 +19,12 @@
     {
       "date": "2026-12-05",
       "label": "12/05 (토)",
-      "summary": "토스쇼핑 랭킹·하루특가 5선(최대 79%) · 쿠팡 할인율 상위 5선(최대 84%)",
+      "summary": "토스쇼핑 랭킹·하루특가 10선(최대 89%) · 쿠팡 골드박스·할인율 상위 10선(최대 80%)",
       "groups": [
         {
           "platform": "toss",
           "platformName": "토스쇼핑",
-          "note": "베스트 랭킹·오늘만 하루특가·인기 급상승에서 할인 큰 상품만 (10시 회차)",
+          "note": "베스트 랭킹·오늘만 하루특가에서 할인 큰 상품만 (10시·13시 회차)",
           "items": [
             {
               "brand": "이장네푸드",
@@ -90,13 +90,78 @@
               "url": "https://toss.shopping/_m/vh3fToN2",
               "image": "assets/2026-12-05/thumb/toss-5-humidifier.jpg",
               "card": "assets/2026-12-05/toss-5-humidifier.png"
+            },
+            {
+              "brand": "레이데이",
+              "title": "마데퓨어 재생 크림, 40ml, 총 3개",
+              "price": 7910,
+              "originPrice": 75000,
+              "discount": 89,
+              "tag": "아이크림 1위",
+              "rating": 4.4,
+              "reviews": 5291,
+              "url": "https://toss.shopping/_m/hfcWEeQw",
+              "image": "assets/2026-12-05/thumb/toss-1-cream.jpg",
+              "card": "assets/2026-12-05/toss-1-cream.png"
+            },
+            {
+              "brand": "살림백서",
+              "title": "오브제 퍼퓸 바디워시, 1L, 2개",
+              "price": 9000,
+              "originPrice": 40000,
+              "discount": 77,
+              "tag": "바디워시 18위",
+              "rating": 4.6,
+              "reviews": 898,
+              "url": "https://toss.shopping/_m/RTkmDAQw",
+              "image": "assets/2026-12-05/thumb/toss-2-bodywash.jpg",
+              "card": "assets/2026-12-05/toss-2-bodywash.png"
+            },
+            {
+              "brand": "마음을파는청년",
+              "title": "경북 부사사과, 15brix, 5kg, 1박스",
+              "price": 10900,
+              "originPrice": 35900,
+              "discount": 69,
+              "tag": "사과 1위",
+              "rating": 4.4,
+              "reviews": 109,
+              "url": "https://toss.shopping/_m/hZ97gYub",
+              "image": "assets/2026-12-05/thumb/toss-3-apple.jpg",
+              "card": "assets/2026-12-05/toss-3-apple.png"
+            },
+            {
+              "brand": "꿀이구마",
+              "title": "한입 미니 약과, 1kg",
+              "price": 7900,
+              "originPrice": 14900,
+              "discount": 46,
+              "tag": "약과 3위",
+              "rating": 4.7,
+              "reviews": 1010,
+              "url": "https://toss.shopping/_m/X4MMUut6",
+              "image": "assets/2026-12-05/thumb/toss-4-yakgwa.jpg",
+              "card": "assets/2026-12-05/toss-4-yakgwa.png"
+            },
+            {
+              "brand": "천연사이다",
+              "title": "제로, 250ml, 30개",
+              "price": 9600,
+              "originPrice": 16500,
+              "discount": 41,
+              "tag": "지금 30일 내 최저가",
+              "rating": 4.8,
+              "reviews": 651,
+              "url": "https://toss.shopping/_m/TYkobaB1",
+              "image": "assets/2026-12-05/thumb/toss-5-cider.jpg",
+              "card": "assets/2026-12-05/toss-5-cider.png"
             }
           ]
         },
         {
           "platform": "coupang",
           "platformName": "쿠팡",
-          "note": "골드박스·할인율 상위 특가에서 가성비 상품만 (10시 회차)",
+          "note": "골드박스·할인율 상위 특가에서 가성비 상품만 (10시·13시 회차)",
           "items": [
             {
               "brand": "이노벨런스",
@@ -162,6 +227,58 @@
               "url": "https://link.coupang.com/a/jdRkiEKh2q",
               "image": "assets/2026-12-05/thumb/cp-5-fabricsoft.jpg",
               "card": "assets/2026-12-05/cp-5-fabricsoft.png"
+            },
+            {
+              "brand": "비바슈슈",
+              "title": "남성용 무지 중목 양말 8켤레",
+              "price": 14990,
+              "originPrice": 74990,
+              "discount": 80,
+              "tag": "쿠팡 할인율 상위",
+              "reviews": 3622,
+              "url": "https://link.coupang.com/a/jd3Q6WYHIq",
+              "image": "assets/2026-12-05/thumb/cp-1-socks.jpg",
+              "card": "assets/2026-12-05/cp-1-socks.png"
+            },
+            {
+              "brand": "NICESUN",
+              "title": "대용량 스마트 가습기 UV 살균",
+              "price": 66400,
+              "discount": 75,
+              "tag": "쿠팡 골드박스 특가",
+              "url": "https://link.coupang.com/a/jd3TzEWxtk",
+              "image": "assets/2026-12-05/thumb/cp-2-humidifier.jpg",
+              "card": "assets/2026-12-05/cp-2-humidifier.png"
+            },
+            {
+              "brand": "스위스톤",
+              "title": "대용량 노트북 백팩 확장형",
+              "price": 29800,
+              "discount": 70,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jd3UlJhMSO",
+              "image": "assets/2026-12-05/thumb/cp-3-backpack.jpg",
+              "card": "assets/2026-12-05/cp-3-backpack.png"
+            },
+            {
+              "brand": "규토리",
+              "title": "점착식 투인원 귀이개, 24개입",
+              "price": 4400,
+              "discount": 69,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jd3WLYxqE0",
+              "image": "assets/2026-12-05/thumb/cp-4-eartool.jpg",
+              "card": "assets/2026-12-05/cp-4-eartool.png"
+            },
+            {
+              "brand": "한국민속촌",
+              "title": "자유이용권, ~12.31 (당일 사용 가능)",
+              "price": 10000,
+              "discount": 68,
+              "tag": "당일 사용 가능",
+              "url": "https://link.coupang.com/a/jd3VyaOnGm",
+              "image": "assets/2026-12-05/thumb/cp-5-folkvillage.jpg",
+              "card": "assets/2026-12-05/cp-5-folkvillage.png"
             }
           ]
         }
