@@ -19,7 +19,7 @@
     {
       "date": "2026-12-06",
       "label": "12/06 (일)",
-      "summary": "토스쇼핑 랭킹·최저가 5선(최대 90%) · 쿠팡 골드박스·할인율 상위 5선(최대 85%)",
+      "summary": "토스쇼핑 랭킹·최저가 10선(최대 90%) · 쿠팡 골드박스·할인율 상위 10선(최대 85%)",
       "groups": [
         {
           "platform": "toss",
@@ -150,6 +150,140 @@
               "url": "https://link.coupang.com/a/jfwV8X2N88",
               "image": "assets/2026-12-06/thumb/cp-5-roborock.jpg",
               "card": "assets/2026-12-06/cp-5-roborock.png"
+            }
+          ]
+        },
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "베스트 랭킹·하루특가에서 할인 큰 상품만 (13시 회차, 10시 중복 제외)",
+          "items": [
+            {
+              "brand": "레이데이",
+              "title": "비타민C 에너지 앰플, 13ml, 5개",
+              "price": 7050,
+              "originPrice": 45000,
+              "discount": 84,
+              "tag": "앰플 1위 · ★4.6",
+              "url": "https://toss.shopping/_m/NmTqQLqu",
+              "image": "assets/2026-12-06/thumb/toss-1-ampoule.jpg",
+              "card": "assets/2026-12-06/toss-1-ampoule.png",
+              "rating": 4.6,
+              "reviews": 5212
+            },
+            {
+              "brand": "수뜰리에",
+              "title": "퍼퓸 고체 탈취제, 밤쉘향, 310g, 3개",
+              "price": 13290,
+              "originPrice": 89800,
+              "discount": 85,
+              "tag": "30일 최저가 · ★4.8",
+              "url": "https://toss.shopping/_m/r3HfmvWw",
+              "image": "assets/2026-12-06/thumb/toss-2-deodorant.jpg",
+              "card": "assets/2026-12-06/toss-2-deodorant.png",
+              "rating": 4.8,
+              "reviews": 159
+            },
+            {
+              "brand": "유별난",
+              "title": "이북식 왕만두, 1kg, 3봉",
+              "price": 20670,
+              "originPrice": 45000,
+              "discount": 54,
+              "tag": "30일 최저가 · ★4.7",
+              "url": "https://toss.shopping/_m/r2jOPPdy",
+              "image": "assets/2026-12-06/thumb/toss-3-mandu.jpg",
+              "card": "assets/2026-12-06/toss-3-mandu.png",
+              "rating": 4.7,
+              "reviews": 1441
+            },
+            {
+              "brand": "유한메디카",
+              "title": "고함량 마그네슘 엔 탑 400 맥스, 90정",
+              "price": 10072,
+              "originPrice": 47900,
+              "discount": 78,
+              "tag": "마그네슘 1위 · ★4.6",
+              "url": "https://toss.shopping/_m/Du0TiKTw",
+              "image": "assets/2026-12-06/thumb/toss-4-magnesium.jpg",
+              "card": "assets/2026-12-06/toss-4-magnesium.png",
+              "rating": 4.6,
+              "reviews": 1476
+            },
+            {
+              "brand": "온테이블",
+              "title": "구운조미감태, 16매, 60g",
+              "price": 9880,
+              "originPrice": 23000,
+              "discount": 57,
+              "tag": "김밥용김 3위 · ★4.5",
+              "url": "https://toss.shopping/_m/D6hyKdqz",
+              "image": "assets/2026-12-06/thumb/toss-5-gamtae.jpg",
+              "card": "assets/2026-12-06/toss-5-gamtae.png",
+              "rating": 4.5,
+              "reviews": 780
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "할인율이 높은 상품에서 고른 5선 (13시 회차, 10시 중복 제외)",
+          "items": [
+            {
+              "brand": "하늬홈",
+              "title": "원터치 계량 다용도 밀폐 쌀통, 크림 화이트",
+              "price": 11900,
+              "originPrice": 38900,
+              "discount": 69,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jfJegKRUgS",
+              "image": "assets/2026-12-06/thumb/cp-1-ricetong.jpg",
+              "card": "assets/2026-12-06/cp-1-ricetong.png"
+            },
+            {
+              "brand": "산지직송",
+              "title": "국내산 호풍미 호박고구마, 2kg (특상)",
+              "price": 9900,
+              "originPrice": 32900,
+              "discount": 69,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jfJftS405c",
+              "image": "assets/2026-12-06/thumb/cp-2-sweetpotato.jpg",
+              "card": "assets/2026-12-06/cp-2-sweetpotato.png"
+            },
+            {
+              "brand": "르포스",
+              "title": "남자 기모 레깅스 타이즈 내복 하의 2p",
+              "price": 15900,
+              "originPrice": 49900,
+              "discount": 68,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jfJgBBi2HA",
+              "image": "assets/2026-12-06/thumb/cp-3-leggings.jpg",
+              "card": "assets/2026-12-06/cp-3-leggings.png"
+            },
+            {
+              "brand": "쿠팡특가",
+              "title": "보온보냉 스텐 진공 빨대컵, 900ml",
+              "price": 19900,
+              "originPrice": 59900,
+              "discount": 66,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jfJhWgSo32",
+              "image": "assets/2026-12-06/thumb/cp-4-tumbler.jpg",
+              "card": "assets/2026-12-06/cp-4-tumbler.png"
+            },
+            {
+              "brand": "산지직송",
+              "title": "상주 곶감 반건시, 500g",
+              "price": 12800,
+              "originPrice": 37700,
+              "discount": 66,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jfJk2Pyg9s",
+              "image": "assets/2026-12-06/thumb/cp-5-persimmon.jpg",
+              "card": "assets/2026-12-06/cp-5-persimmon.png"
             }
           ]
         }
