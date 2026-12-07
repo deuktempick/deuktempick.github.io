@@ -17,6 +17,147 @@
   },
   "days": [
     {
+      "date": "2026-12-07",
+      "label": "12/07 (월)",
+      "summary": "토스쇼핑 최저가·특가 5선(최대 92%) · 쿠팡 할인율 상위 5선(최대 70%)",
+      "groups": [
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "최저가·베스트 랭킹에서 할인 큰 상품만 (10시 회차)",
+          "items": [
+            {
+              "brand": "리스앤리드",
+              "title": "파이토 PDRN 글로우 세럼, 30ml, 1개",
+              "price": 6353,
+              "originPrice": 42000,
+              "discount": 84,
+              "tag": "84% 특가 · ★4.6",
+              "rating": 4.6,
+              "reviews": 724,
+              "url": "https://toss.shopping/_m/FMKJbtcf",
+              "image": "assets/2026-12-07/thumb/toss-1-serum.jpg",
+              "card": "assets/2026-12-07/toss-1-serum.png"
+            },
+            {
+              "brand": "앙쥬",
+              "title": "노니콜라겐 모공 폼클렌징, 100ml, 총 3개",
+              "price": 4590,
+              "originPrice": null,
+              "discount": 92,
+              "tag": "92% 특가 · ★4.5",
+              "rating": 4.5,
+              "reviews": 246,
+              "url": "https://toss.shopping/_m/RI6Hfn09",
+              "image": "assets/2026-12-07/thumb/toss-2-ange.jpg",
+              "card": "assets/2026-12-07/toss-2-ange.png"
+            },
+            {
+              "brand": "서귀포",
+              "title": "조생 감귤 15Brix, 10kg, 1개",
+              "price": 11800,
+              "originPrice": null,
+              "discount": 70,
+              "tag": "70% 특가 · ★4.3",
+              "rating": 4.3,
+              "reviews": 4942,
+              "url": "https://toss.shopping/_m/31bHhI28",
+              "image": "assets/2026-12-07/thumb/toss-3-tangerine.jpg",
+              "card": "assets/2026-12-07/toss-3-tangerine.png"
+            },
+            {
+              "brand": "터치",
+              "title": "실내건조 아토캡 라벤더 캡슐세제, 8g, 120개입",
+              "price": 6500,
+              "originPrice": 13900,
+              "discount": 53,
+              "tag": "캡슐세제 7위 · ★4.7",
+              "rating": 4.7,
+              "reviews": 13812,
+              "url": "https://toss.shopping/_m/1MQa1STd",
+              "image": "assets/2026-12-07/thumb/toss-4-capsule.jpg",
+              "card": "assets/2026-12-07/toss-4-capsule.png"
+            },
+            {
+              "brand": "올챌린지",
+              "title": "뽑아쓰는 3겹 키친타월 그레이, 100매, 9개",
+              "price": 6900,
+              "originPrice": 20000,
+              "discount": 65,
+              "tag": "키친타올 8위 · ★4.7",
+              "rating": 4.7,
+              "reviews": 1496,
+              "url": "https://toss.shopping/_m/7mIdbAs6",
+              "image": "assets/2026-12-07/thumb/toss-5-kitchen.jpg",
+              "card": "assets/2026-12-07/toss-5-kitchen.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "할인율 높은 상품에서 겨울·살림·식품 위주로 (10시 회차)",
+          "items": [
+            {
+              "brand": "비비고",
+              "title": "한우사골곰탕, 500g, 20개",
+              "price": 22100,
+              "originPrice": 70000,
+              "discount": 68,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jhb9TB9F4m",
+              "image": "assets/2026-12-07/thumb/cp-1-gomtang.jpg",
+              "card": "assets/2026-12-07/cp-1-gomtang.png"
+            },
+            {
+              "brand": "HanilMedical",
+              "title": "전기요 온도조절기 4PIN HL-203D, 1개",
+              "price": 10000,
+              "originPrice": 34000,
+              "discount": 70,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jhchrlYrXE",
+              "image": "assets/2026-12-07/thumb/cp-2-electric.jpg",
+              "card": "assets/2026-12-07/cp-2-electric.png"
+            },
+            {
+              "brand": "모더너리",
+              "title": "핸드폰 감옥 타이머 락 박스, 화이트",
+              "price": 12900,
+              "originPrice": 42900,
+              "discount": 69,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jhcjz7MgjA",
+              "image": "assets/2026-12-07/thumb/cp-3-lockbox.jpg",
+              "card": "assets/2026-12-07/cp-3-lockbox.png"
+            },
+            {
+              "brand": "해남 프리미엄",
+              "title": "베니하루카 꿀고구마, 왕대 5kg",
+              "price": 19900,
+              "originPrice": 61000,
+              "discount": 67,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jhcmXBHJh6",
+              "image": "assets/2026-12-07/thumb/cp-4-sweetpotato.jpg",
+              "card": "assets/2026-12-07/cp-4-sweetpotato.png"
+            },
+            {
+              "brand": "스케쳐스",
+              "title": "여성용 고 스텝 라이트 운동화 SP0WW22Y162",
+              "price": 28440,
+              "originPrice": 89000,
+              "discount": 68,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jhcsyMec6S",
+              "image": "assets/2026-12-07/thumb/cp-5-sneakers.jpg",
+              "card": "assets/2026-12-07/cp-5-sneakers.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "label": "12/06 (일)",
       "summary": "토스쇼핑 랭킹·최저가 10선(최대 90%) · 쿠팡 골드박스·할인율 상위 10선(최대 85%)",
