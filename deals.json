@@ -19,7 +19,7 @@
     {
       "date": "2026-12-07",
       "label": "12/07 (월)",
-      "summary": "토스쇼핑 최저가·특가 5선(최대 92%) · 쿠팡 할인율 상위 5선(최대 70%)",
+      "summary": "토스쇼핑 최저가·특가 10선(최대 92%) · 쿠팡 할인 상위 10선(최대 70%) — 10시·17:30 회차",
       "groups": [
         {
           "platform": "toss",
@@ -152,6 +152,138 @@
               "url": "https://link.coupang.com/a/jhcsyMec6S",
               "image": "assets/2026-12-07/thumb/cp-5-sneakers.jpg",
               "card": "assets/2026-12-07/cp-5-sneakers.png"
+            }
+          ]
+        },
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "최저가·베스트 랭킹에서 할인 큰 상품만 (17:30 회차)",
+          "items": [
+            {
+              "brand": "수뜰리에",
+              "title": "퍼퓸 고체 탈취제, 밤쉘향, 310g, 2개",
+              "price": 9900,
+              "originPrice": 59800,
+              "discount": 83,
+              "tag": "83% 특가 · ★4.7",
+              "rating": 4.7,
+              "reviews": 25086,
+              "url": "https://toss.shopping/_m/ZgLOFLdh",
+              "image": "assets/2026-12-07/thumb/toss-1-odor.jpg",
+              "card": "assets/2026-12-07/toss-1-odor.png"
+            },
+            {
+              "brand": "파파네정육점",
+              "title": "통삼겹살 수육용, 1kg, 2개",
+              "price": 14900,
+              "originPrice": 38900,
+              "discount": 61,
+              "tag": "61% 특가 · ★4.3",
+              "rating": 4.3,
+              "reviews": 11128,
+              "url": "https://toss.shopping/_m/ng7t3GNB",
+              "image": "assets/2026-12-07/thumb/toss-2-pork.jpg",
+              "card": "assets/2026-12-07/toss-2-pork.png"
+            },
+            {
+              "brand": "맛꾼",
+              "title": "구운란 대란, 30구, 1개",
+              "price": 10900,
+              "originPrice": 19900,
+              "discount": 45,
+              "tag": "45% 특가 · ★4.7",
+              "rating": 4.7,
+              "reviews": 19506,
+              "url": "https://toss.shopping/_m/X6LnotDl",
+              "image": "assets/2026-12-07/thumb/toss-3-egg.jpg",
+              "card": "assets/2026-12-07/toss-3-egg.png"
+            },
+            {
+              "brand": "올리",
+              "title": "프리미엄 워싱소다, 3kg, 2개",
+              "price": 6990,
+              "originPrice": 15000,
+              "discount": 53,
+              "tag": "53% 특가 · ★4.8",
+              "rating": 4.8,
+              "reviews": 1925,
+              "url": "https://toss.shopping/_m/HdXYl3lf",
+              "image": "assets/2026-12-07/thumb/toss-4-soda.jpg",
+              "card": "assets/2026-12-07/toss-4-soda.png"
+            },
+            {
+              "brand": "토니모리",
+              "title": "스킨톤픽싱커버쿠션, 01아이보리, 13g",
+              "price": 8200,
+              "originPrice": 30000,
+              "discount": 72,
+              "tag": "72% 특가 · 쿠션",
+              "url": "https://toss.shopping/_m/dm5q3ahf",
+              "image": "assets/2026-12-07/thumb/toss-5-cushion.jpg",
+              "card": "assets/2026-12-07/toss-5-cushion.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "할인율 높은 상품에서 겨울·살림·식품 위주로 (17:30 회차)",
+          "items": [
+            {
+              "brand": "베이제",
+              "title": "다용도 식품 보관용기 세트, 3종",
+              "price": 16500,
+              "originPrice": 56700,
+              "discount": 70,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jhHd1qvH76",
+              "image": "assets/2026-12-07/thumb/cp-1-container.jpg",
+              "card": "assets/2026-12-07/cp-1-container.png"
+            },
+            {
+              "brand": "실버리",
+              "title": "1+1 겨울 여성 접이식 귀도리",
+              "price": 8800,
+              "originPrice": 27800,
+              "discount": 68,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jhHe6LpVe0",
+              "image": "assets/2026-12-07/thumb/cp-2-earmuff.jpg",
+              "card": "assets/2026-12-07/cp-2-earmuff.png"
+            },
+            {
+              "brand": "MANTU",
+              "title": "사계절 밀크 벨벳 극세사 담요",
+              "price": 7830,
+              "originPrice": 23550,
+              "discount": 66,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jhHgh0gTzo",
+              "image": "assets/2026-12-07/thumb/cp-3-blanket.jpg",
+              "card": "assets/2026-12-07/cp-3-blanket.png"
+            },
+            {
+              "brand": "미친특가",
+              "title": "가정용 제주콜라비, 3kg, 1박스",
+              "price": 7130,
+              "originPrice": 22130,
+              "discount": 67,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jhHhf3g8rs",
+              "image": "assets/2026-12-07/thumb/cp-4-kohlrabi.jpg",
+              "card": "assets/2026-12-07/cp-4-kohlrabi.png"
+            },
+            {
+              "brand": "꽃을든남자",
+              "title": "이모션 클래식 로션, 160ml, 2개",
+              "price": 13200,
+              "originPrice": 40000,
+              "discount": 67,
+              "tag": "쿠팡 할인율 상위",
+              "url": "https://link.coupang.com/a/jhHila8mJw",
+              "image": "assets/2026-12-07/thumb/cp-5-lotion.jpg",
+              "card": "assets/2026-12-07/cp-5-lotion.png"
             }
           ]
         }
