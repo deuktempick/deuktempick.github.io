@@ -17,6 +17,157 @@
   },
   "days": [
     {
+      "date": "2026-12-08",
+      "label": "12/08 (화)",
+      "summary": "토스쇼핑 최저가·특가 5선(최대 90%) · 쿠팡 할인율 상위 5선(최대 68%) — 07:30 출근길 회차",
+      "groups": [
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "최저가·베스트 랭킹·하루특가에서 할인 큰 상품만 (07:30 출근길 회차)",
+          "items": [
+            {
+              "brand": "투라",
+              "title": "뱀파이어 여신 쿠션세트, 케이스 랜덤 1개 + 리필 2개, 23호, 1세트",
+              "price": 17400,
+              "originPrice": 180000,
+              "discount": 90,
+              "tag": "90% 특가 · ★4.4",
+              "rating": 4.4,
+              "reviews": 252,
+              "url": "https://toss.shopping/_m/vBE0WMng",
+              "image": "assets/2026-12-08/thumb/toss-1-cushion.jpg",
+              "card": "assets/2026-12-08/toss-1-cushion.png"
+            },
+            {
+              "brand": "제주향",
+              "title": "감귤 천혜향 100% 착즙 주스, 330ml, 8병",
+              "price": 5400,
+              "originPrice": 28000,
+              "discount": 90,
+              "tag": "90% 특가 · 8병",
+              "rating": null,
+              "reviews": null,
+              "url": "https://toss.shopping/_m/fPBGi86",
+              "image": "assets/2026-12-08/thumb/toss-2-juice.jpg",
+              "card": "assets/2026-12-08/toss-2-juice.png"
+            },
+            {
+              "brand": "올챌린지",
+              "title": "천연펄프 화장지, 3겹, 30m, 30롤, 2팩",
+              "price": 16900,
+              "originPrice": 50000,
+              "discount": 66,
+              "tag": "66% 특가 · ★4.7",
+              "rating": 4.7,
+              "reviews": 8232,
+              "url": "https://toss.shopping/_m/5O6TKuDw",
+              "image": "assets/2026-12-08/thumb/toss-3-tissue.jpg",
+              "card": "assets/2026-12-08/toss-3-tissue.png"
+            },
+            {
+              "brand": "동아오츠카",
+              "title": "나랑드사이다 제로, 그린애플, 345ml, 24개",
+              "price": 10320,
+              "originPrice": 25000,
+              "discount": 58,
+              "tag": "최저가보상 · ★4.8",
+              "rating": 4.8,
+              "reviews": 1158,
+              "url": "https://toss.shopping/_m/7m7Z9UFc",
+              "image": "assets/2026-12-08/thumb/toss-4-cider.jpg",
+              "card": "assets/2026-12-08/toss-4-cider.png"
+            },
+            {
+              "brand": "슬림떡볶이",
+              "title": "로제맛, 230g, 4개 · 즉석떡볶이 1위",
+              "price": 6350,
+              "originPrice": 15600,
+              "discount": 59,
+              "tag": "59% 특가 · ★4.6",
+              "rating": 4.6,
+              "reviews": 7091,
+              "url": "https://toss.shopping/_m/rVcx3PTa",
+              "image": "assets/2026-12-08/thumb/toss-5-tteok.jpg",
+              "card": "assets/2026-12-08/toss-5-tteok.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "할인율이 높은 상품에서 겨울·살림·먹거리 위주로 (07:30 출근길 회차)",
+          "items": [
+            {
+              "brand": "오늘만특가",
+              "title": "국내산 고당도선별 아삭달콤 단감, 1박스, 10kg (51-60과)",
+              "price": 27800,
+              "originPrice": 89000,
+              "discount": 68,
+              "tag": "68% · 오늘만특가",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jiE70EVl6G",
+              "image": "assets/2026-12-08/thumb/cp-1-persimmon.jpg",
+              "card": "assets/2026-12-08/cp-1-persimmon.png"
+            },
+            {
+              "brand": "카이먼홍",
+              "title": "프리미엄 300도 내열 인덕션 보호 매트, 3개, 헤리티지 네이비",
+              "price": 9900,
+              "originPrice": 30900,
+              "discount": 67,
+              "tag": "67% · 300도 내열",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jiE9aGmvKu",
+              "image": "assets/2026-12-08/thumb/cp-2-mat.jpg",
+              "card": "assets/2026-12-08/cp-2-mat.png"
+            },
+            {
+              "brand": "COVERONE",
+              "title": "벨크로 포함 확장형 길이조절 멀티탭 정리함, 화이트, 1세트",
+              "price": 10980,
+              "originPrice": 32800,
+              "discount": 66,
+              "tag": "66% · 벨크로 포함",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jiE96wg3Xw",
+              "image": "assets/2026-12-08/thumb/cp-3-multitap.jpg",
+              "card": "assets/2026-12-08/cp-3-multitap.png"
+            },
+            {
+              "brand": "SNRD",
+              "title": "초경량 런닝화 SN608",
+              "price": 19900,
+              "originPrice": 59900,
+              "discount": 66,
+              "tag": "66% · 초경량",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jiFa2qiiEC",
+              "image": "assets/2026-12-08/thumb/cp-4-sneaker.jpg",
+              "card": "assets/2026-12-08/cp-4-sneaker.png"
+            },
+            {
+              "brand": "해찬들",
+              "title": "사계절 쌈장, 500g, 6개",
+              "price": 12140,
+              "originPrice": 36600,
+              "discount": 66,
+              "tag": "66% · 6개 묶음",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jiFbUT8Swm",
+              "image": "assets/2026-12-08/thumb/cp-5-ssamjang.jpg",
+              "card": "assets/2026-12-08/cp-5-ssamjang.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "label": "12/07 (월)",
       "summary": "토스쇼핑 최저가·특가 10선(최대 92%) · 쿠팡 할인 상위 10선(최대 70%) — 10시·17:30 회차",
