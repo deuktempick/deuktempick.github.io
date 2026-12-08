@@ -17,6 +17,157 @@
   },
   "days": [
     {
+      "date": "2026-12-09",
+      "label": "12/09 (수)",
+      "summary": "토스쇼핑 최저가·특가 5선(최대 84%) · 쿠팡 할인율 상위 5선(최대 80%) — 07:30 출근길 회차",
+      "groups": [
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "최저가·베스트 랭킹·인기 급상승에서 할인 큰 상품만 (07:30 출근길 회차)",
+          "items": [
+            {
+              "brand": "AHC",
+              "title": "프리미어 앰플 인 아이크림 코어 리프팅, 12ml, 10개",
+              "price": 16590,
+              "originPrice": 110000,
+              "discount": 84,
+              "tag": "84% 특가 · ★4.6",
+              "rating": 4.6,
+              "reviews": 380,
+              "url": "https://toss.shopping/_m/T7hRO6D6",
+              "image": "assets/2026-12-09/thumb/am-toss-1-ahc.jpg",
+              "card": "assets/2026-12-09/am-toss-1-ahc.png"
+            },
+            {
+              "brand": "살림시대",
+              "title": "퍼퓸 향기 부스터, 화이트 플라워향, 250g, 2개",
+              "price": 9990,
+              "originPrice": 50000,
+              "discount": 80,
+              "tag": "80% 특가 · ★4.6",
+              "rating": 4.6,
+              "reviews": 315,
+              "url": "https://toss.shopping/_m/FFeBoV59",
+              "image": "assets/2026-12-09/thumb/am-toss-2-booster.jpg",
+              "card": "assets/2026-12-09/am-toss-2-booster.png"
+            },
+            {
+              "brand": "먼프리",
+              "title": "맥주효모 모발 케어 트리트먼트, 카멜리아향, 1.059L, 1개",
+              "price": 7900,
+              "originPrice": 36900,
+              "discount": 78,
+              "tag": "78% 특가 · ★4.4",
+              "rating": 4.4,
+              "reviews": 226,
+              "url": "https://toss.shopping/_m/dW7Gjy44",
+              "image": "assets/2026-12-09/thumb/am-toss-3-treatment.jpg",
+              "card": "assets/2026-12-09/am-toss-3-treatment.png"
+            },
+            {
+              "brand": "제주 감귤",
+              "title": "대과(2L-L), 5kg, 1박스",
+              "price": 5550,
+              "originPrice": 23900,
+              "discount": 76,
+              "tag": "76% 특가 · ★4.2",
+              "rating": 4.2,
+              "reviews": 1541,
+              "url": "https://toss.shopping/_m/hT2ZSicD",
+              "image": "assets/2026-12-09/thumb/am-toss-4-tangerine.jpg",
+              "card": "assets/2026-12-09/am-toss-4-tangerine.png"
+            },
+            {
+              "brand": "로마나",
+              "title": "황금 고구마칩, 320g, 4개",
+              "price": 11900,
+              "originPrice": 39600,
+              "discount": 69,
+              "tag": "69% 특가 · ★4.7",
+              "rating": 4.7,
+              "reviews": 1836,
+              "url": "https://toss.shopping/_m/bi14apSc",
+              "image": "assets/2026-12-09/thumb/am-toss-5-chips.jpg",
+              "card": "assets/2026-12-09/am-toss-5-chips.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "쿠팡 파트너스 골드박스·패션 특가에서 할인율 높은 상품만 (07:30 출근길 회차)",
+          "items": [
+            {
+              "brand": "비바슈슈",
+              "title": "남성용 쫀쫀하고 목이 긴 무지 중목 양말 8켤레",
+              "price": 14990,
+              "originPrice": 74990,
+              "discount": 80,
+              "tag": "80% 특가 · 겨울 양말",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jkj8jv5dTM",
+              "image": "assets/2026-12-09/thumb/am-cp-1-socks.jpg",
+              "card": "assets/2026-12-09/am-cp-1-socks.png"
+            },
+            {
+              "brand": "스위스톤",
+              "title": "대용량 노트북 백팩 확장형 ST4D18",
+              "price": 29800,
+              "originPrice": 98000,
+              "discount": 70,
+              "tag": "70% 특가 · 노트북 수납",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jkj9r19c1A",
+              "image": "assets/2026-12-09/thumb/am-cp-2-backpack.jpg",
+              "card": "assets/2026-12-09/am-cp-2-backpack.png"
+            },
+            {
+              "brand": "아머렉스",
+              "title": "UV자외선차단 3단자동우산 접이식 암막 우양산",
+              "price": 9900,
+              "originPrice": 25000,
+              "discount": 60,
+              "tag": "60% 특가 · UV차단",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jkkapzLY0y",
+              "image": "assets/2026-12-09/thumb/am-cp-3-umbrella.jpg",
+              "card": "assets/2026-12-09/am-cp-3-umbrella.png"
+            },
+            {
+              "brand": "피죤",
+              "title": "강력탈취 섬유유연제 핑크로즈 본품, 3.1L, 4개",
+              "price": 13600,
+              "originPrice": 28200,
+              "discount": 51,
+              "tag": "51% 특가 · 3.1L×4",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jkkbhaYdaK",
+              "image": "assets/2026-12-09/thumb/am-cp-4-softener.jpg",
+              "card": "assets/2026-12-09/am-cp-4-softener.png"
+            },
+            {
+              "brand": "사조",
+              "title": "참치액, 2.1kg, 1개",
+              "price": 9360,
+              "originPrice": 18500,
+              "discount": 49,
+              "tag": "49% 특가 · 2.1kg",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jkkb9CzVlc",
+              "image": "assets/2026-12-09/thumb/am-cp-5-tuna.jpg",
+              "card": "assets/2026-12-09/am-cp-5-tuna.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "label": "12/08 (화)",
       "summary": "토스쇼핑 최저가·특가 10선(최대 90%) · 쿠팡 할인율 상위 10선(최대 70%) — 07:30·17:30 회차",
