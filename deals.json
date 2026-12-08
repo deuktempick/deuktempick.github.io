@@ -19,7 +19,7 @@
     {
       "date": "2026-12-08",
       "label": "12/08 (화)",
-      "summary": "토스쇼핑 최저가·특가 5선(최대 90%) · 쿠팡 할인율 상위 5선(최대 68%) — 07:30 출근길 회차",
+      "summary": "토스쇼핑 최저가·특가 10선(최대 90%) · 쿠팡 할인율 상위 10선(최대 70%) — 07:30·17:30 회차",
       "groups": [
         {
           "platform": "toss",
@@ -162,6 +162,150 @@
               "url": "https://link.coupang.com/a/jiFbUT8Swm",
               "image": "assets/2026-12-08/thumb/cp-5-ssamjang.jpg",
               "card": "assets/2026-12-08/cp-5-ssamjang.png"
+            }
+          ]
+        },
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "최저가·베스트 랭킹·하루특가에서 할인 큰 상품만 (17:30 퇴근길 회차)",
+          "items": [
+            {
+              "brand": "미르바네스",
+              "title": "울블렌드 입체 짜임 니트 풀오버, 블루, 77, 1개",
+              "price": 5900,
+              "originPrice": 59000,
+              "discount": 90,
+              "tag": "90% 특가 · ★4.4",
+              "rating": 4.4,
+              "reviews": 9,
+              "url": "https://toss.shopping/_m/15UqmKRm",
+              "image": "assets/2026-12-08/thumb/pm-toss-1-knit.jpg",
+              "card": "assets/2026-12-08/pm-toss-1-knit.png"
+            },
+            {
+              "brand": "수뜰리에",
+              "title": "퍼퓸 고체 탈취제, 밤쉘향, 310g, 2개",
+              "price": 9900,
+              "originPrice": 59800,
+              "discount": 83,
+              "tag": "83% 특가 · ★4.7",
+              "rating": 4.7,
+              "reviews": 25112,
+              "url": "https://toss.shopping/_m/ZgLOFLdh",
+              "image": "assets/2026-12-08/thumb/pm-toss-2-deodorant.jpg",
+              "card": "assets/2026-12-08/pm-toss-2-deodorant.png"
+            },
+            {
+              "brand": "프로프룻",
+              "title": "설향딸기 특품, 상, 350g, 1박스",
+              "price": 9900,
+              "originPrice": 49900,
+              "discount": 80,
+              "tag": "80% 특가 · 제철",
+              "rating": null,
+              "reviews": null,
+              "url": "https://toss.shopping/_m/TxnjBll",
+              "image": "assets/2026-12-08/thumb/pm-toss-3-strawberry.jpg",
+              "card": "assets/2026-12-08/pm-toss-3-strawberry.png"
+            },
+            {
+              "brand": "파파네정육점",
+              "title": "통삼겹살, 수육용, 1kg, 2개",
+              "price": 18310,
+              "originPrice": 38900,
+              "discount": 52,
+              "tag": "52% 특가 · ★4.3",
+              "rating": 4.3,
+              "reviews": 11332,
+              "url": "https://toss.shopping/_m/ng7t3GNB",
+              "image": "assets/2026-12-08/thumb/pm-toss-4-pork.jpg",
+              "card": "assets/2026-12-08/pm-toss-4-pork.png"
+            },
+            {
+              "brand": "이지앤프리",
+              "title": "에어클립 프레시 밀폐용기 체험팩, 레몬, 5종, 7P, 1세트",
+              "price": 8990,
+              "originPrice": 28400,
+              "discount": 68,
+              "tag": "68% · 선착순특가",
+              "rating": 4.6,
+              "reviews": 3975,
+              "url": "https://toss.shopping/_m/rWW4VK1x",
+              "image": "assets/2026-12-08/thumb/pm-toss-5-container.jpg",
+              "card": "assets/2026-12-08/pm-toss-5-container.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "할인율이 높은 상품에서 겨울·살림·먹거리 위주로 (17:30 퇴근길 회차)",
+          "items": [
+            {
+              "brand": "HanilMedical",
+              "title": "전기요 온도조절기 4PIN HL-203D 랜덤발송, 1개",
+              "price": 10000,
+              "originPrice": 34000,
+              "discount": 70,
+              "tag": "70% · 4PIN",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jjl1Wl3EKy",
+              "image": "assets/2026-12-08/thumb/pm-cp-1-heater.jpg",
+              "card": "assets/2026-12-08/pm-cp-1-heater.png"
+            },
+            {
+              "brand": "아우라7",
+              "title": "초강력 무타공 흡착 무광 스텐 후크, 3개, 스텐 무광 실버",
+              "price": 8800,
+              "originPrice": 29000,
+              "discount": 69,
+              "tag": "69% · 3+1",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jjl24VVRW8",
+              "image": "assets/2026-12-08/thumb/pm-cp-2-hook.jpg",
+              "card": "assets/2026-12-08/pm-cp-2-hook.png"
+            },
+            {
+              "brand": "르포스",
+              "title": "남자 기모 레깅스 타이즈 내복 하의 2p",
+              "price": 15900,
+              "originPrice": 49900,
+              "discount": 68,
+              "tag": "68% · 기모 내복",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jjl3WWg1zo",
+              "image": "assets/2026-12-08/thumb/pm-cp-3-leggings.jpg",
+              "card": "assets/2026-12-08/pm-cp-3-leggings.png"
+            },
+            {
+              "brand": "꽃을든남자",
+              "title": "이모션 클래식 로션, 2개, 160ml",
+              "price": 13200,
+              "originPrice": 40000,
+              "discount": 67,
+              "tag": "67% · 2개",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jjl4Iqqzue",
+              "image": "assets/2026-12-08/thumb/pm-cp-4-lotion.jpg",
+              "card": "assets/2026-12-08/pm-cp-4-lotion.png"
+            },
+            {
+              "brand": "제철초특가",
+              "title": "제주해풍 자색콜라비 아삭한 다이어트간식, 1세트, 1kg",
+              "price": 7500,
+              "originPrice": 25000,
+              "discount": 70,
+              "tag": "70% · 제철초특가",
+              "rating": null,
+              "reviews": null,
+              "url": "https://link.coupang.com/a/jjl5qoMPK0",
+              "image": "assets/2026-12-08/thumb/pm-cp-5-colraby.jpg",
+              "card": "assets/2026-12-08/pm-cp-5-colraby.png"
             }
           ]
         }
