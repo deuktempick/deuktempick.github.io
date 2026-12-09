@@ -19,7 +19,7 @@
     {
       "date": "2026-12-09",
       "label": "12/09 (수)",
-      "summary": "토스쇼핑 최저가·특가 5선(최대 84%) · 쿠팡 할인율 상위 5선(최대 80%) — 07:30 출근길 회차",
+      "summary": "토스쇼핑 최저가·특가 10선(최대 84%) · 쿠팡 할인율 상위 10선(최대 80%) — 07:30 출근길 + 17:30 퇴근길",
       "groups": [
         {
           "platform": "toss",
@@ -90,6 +90,71 @@
               "url": "https://toss.shopping/_m/bi14apSc",
               "image": "assets/2026-12-09/thumb/am-toss-5-chips.jpg",
               "card": "assets/2026-12-09/am-toss-5-chips.png"
+            },
+            {
+              "brand": "시래기 곱창전골",
+              "title": "곱창전골, 1kg, 2개",
+              "price": 13330,
+              "originPrice": 41800,
+              "discount": 68,
+              "tag": "68% 특가 · ★4.5",
+              "rating": 4.5,
+              "reviews": 211,
+              "url": "https://toss.shopping/_m/5n1PgPFw",
+              "image": "assets/2026-12-09/thumb/pm-toss-1-gopchang.jpg",
+              "card": "assets/2026-12-09/pm-toss-1-gopchang.png"
+            },
+            {
+              "brand": "이롬",
+              "title": "국내산 약콩 무가당 두유, 190ml, 64개",
+              "price": 24900,
+              "originPrice": 67200,
+              "discount": 62,
+              "tag": "62% 특가 · ★4.7",
+              "rating": 4.7,
+              "reviews": 611,
+              "url": "https://toss.shopping/_m/38Vujxp1",
+              "image": "assets/2026-12-09/thumb/pm-toss-2-soymilk.jpg",
+              "card": "assets/2026-12-09/pm-toss-2-soymilk.png"
+            },
+            {
+              "brand": "유한락스",
+              "title": "욕실청소용, 600ml, 4개",
+              "price": 10090,
+              "originPrice": 26000,
+              "discount": 61,
+              "tag": "61% 특가 · ★4.5",
+              "rating": 4.5,
+              "reviews": 62,
+              "url": "https://toss.shopping/_m/Pn3ktXxh",
+              "image": "assets/2026-12-09/thumb/pm-toss-3-locks.jpg",
+              "card": "assets/2026-12-09/pm-toss-3-locks.png"
+            },
+            {
+              "brand": "배스킨라빈스",
+              "title": "아몬드 봉봉 크림 파이, 336g, 3개",
+              "price": 9070,
+              "originPrice": 21000,
+              "discount": 56,
+              "tag": "56% 특가 · ★4.7",
+              "rating": 4.7,
+              "reviews": 4397,
+              "url": "https://toss.shopping/_m/PgRMVi75",
+              "image": "assets/2026-12-09/thumb/pm-toss-4-pie.jpg",
+              "card": "assets/2026-12-09/pm-toss-4-pie.png"
+            },
+            {
+              "brand": "바덴하임",
+              "title": "몽실이 슬라이딩 지퍼백 세트",
+              "price": 8900,
+              "originPrice": 19900,
+              "discount": 55,
+              "tag": "55% 특가 · ★4.7",
+              "rating": 4.7,
+              "reviews": 1148,
+              "url": "https://toss.shopping/_m/pQzZMemg",
+              "image": "assets/2026-12-09/thumb/pm-toss-5-zipper.jpg",
+              "card": "assets/2026-12-09/pm-toss-5-zipper.png"
             }
           ]
         },
@@ -162,6 +227,71 @@
               "url": "https://link.coupang.com/a/jkkb9CzVlc",
               "image": "assets/2026-12-09/thumb/am-cp-5-tuna.jpg",
               "card": "assets/2026-12-09/am-cp-5-tuna.png"
+            },
+            {
+              "brand": "아르누보",
+              "title": "2027 클로드 모네 명화 벽걸이 달력 A3",
+              "price": 5920,
+              "originPrice": 15000,
+              "discount": 60,
+              "tag": "60% 특가 · 2027년",
+              "rating": 4.5,
+              "reviews": 8,
+              "url": "https://link.coupang.com/a/jk1huvWxiK",
+              "image": "assets/2026-12-09/thumb/pm-cp-1-calendar.jpg",
+              "card": "assets/2026-12-09/pm-cp-1-calendar.png"
+            },
+            {
+              "brand": "LG생활건강",
+              "title": "수려한 본 탄력 크림, 75ml, 1개",
+              "price": 25200,
+              "originPrice": 55000,
+              "discount": 54,
+              "tag": "54% 특가 · ★4.5",
+              "rating": 4.5,
+              "reviews": 8465,
+              "url": "https://link.coupang.com/a/jk1jNss5Se",
+              "image": "assets/2026-12-09/thumb/pm-cp-2-cream.jpg",
+              "card": "assets/2026-12-09/pm-cp-2-cream.png"
+            },
+            {
+              "brand": "퀘이커",
+              "title": "마시는 오트밀 단백질, 80g, 16개",
+              "price": 13800,
+              "originPrice": 28770,
+              "discount": 52,
+              "tag": "52% 특가 · 단백질",
+              "rating": 5.0,
+              "reviews": 3369,
+              "url": "https://link.coupang.com/a/jk1kCDRUEm",
+              "image": "assets/2026-12-09/thumb/pm-cp-3-oatmeal.jpg",
+              "card": "assets/2026-12-09/pm-cp-3-oatmeal.png"
+            },
+            {
+              "brand": "고로고로",
+              "title": "초강력 테이프클리너 리필, 6개",
+              "price": 9730,
+              "originPrice": 19300,
+              "discount": 49,
+              "tag": "49% 특가 · 리필 6개",
+              "rating": 4.5,
+              "reviews": 27127,
+              "url": "https://link.coupang.com/a/jk1i3ivTKC",
+              "image": "assets/2026-12-09/thumb/pm-cp-4-cleaner.jpg",
+              "card": "assets/2026-12-09/pm-cp-4-cleaner.png"
+            },
+            {
+              "brand": "듀라셀",
+              "title": "알카라인 AA 20p + AAA 20p, 40개",
+              "price": 20230,
+              "originPrice": 38640,
+              "discount": 47,
+              "tag": "47% 특가 · 40개입",
+              "rating": 5.0,
+              "reviews": 33120,
+              "url": "https://link.coupang.com/a/jk1llFyOUS",
+              "image": "assets/2026-12-09/thumb/pm-cp-5-battery.jpg",
+              "card": "assets/2026-12-09/pm-cp-5-battery.png"
             }
           ]
         }
