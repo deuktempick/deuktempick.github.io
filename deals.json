@@ -17,6 +17,157 @@
   },
   "days": [
     {
+      "date": "2026-12-11",
+      "label": "12/11 (금)",
+      "summary": "토스쇼핑 특가 5선(최대 85%) · 쿠팡 골드박스 특가 5선(최대 71%) — 07:30 출근길 회차",
+      "groups": [
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "겨울 생필품·먹거리 — 폼클렌징·섬유향수·칼집돼지·감자탕·커피",
+          "items": [
+            {
+              "brand": "록키스",
+              "title": "씨 워터 모공 폼클렌징, 120ml, 2개",
+              "price": 7920,
+              "originPrice": 55600,
+              "discount": 85,
+              "tag": "85% 특가 · 지금 30일 내 최저가",
+              "rating": 4.4,
+              "reviews": 23,
+              "url": "https://toss.shopping/_m/PKVgUqP8",
+              "image": "assets/2026-12-11/thumb/am-toss-1-cleanser.jpg",
+              "card": "assets/2026-12-11/am-toss-1-cleanser.png"
+            },
+            {
+              "brand": "멈칫",
+              "title": "섬유향수 소프트블루솝, 250ml, 2개",
+              "price": 10900,
+              "originPrice": 40000,
+              "discount": 72,
+              "tag": "72% 특가 · 지금 30일 내 최저가",
+              "rating": 4.6,
+              "reviews": 1654,
+              "url": "https://toss.shopping/_m/DVy87vy2",
+              "image": "assets/2026-12-11/thumb/am-toss-2-fabric.jpg",
+              "card": "assets/2026-12-11/am-toss-2-fabric.png"
+            },
+            {
+              "brand": "고기중독",
+              "title": "왕십리 칼집돼지 왕구이, 1kg, 2팩",
+              "price": 15510,
+              "originPrice": 49900,
+              "discount": 68,
+              "tag": "68% 특가 · 지금 30일 내 최저가",
+              "rating": 4.5,
+              "reviews": 2341,
+              "url": "https://toss.shopping/_m/1V5nbxgy",
+              "image": "assets/2026-12-11/thumb/am-toss-3-pork.jpg",
+              "card": "assets/2026-12-11/am-toss-3-pork.png"
+            },
+            {
+              "brand": "대한민국농수산",
+              "title": "착한감자탕, 3kg, 1개",
+              "price": 13200,
+              "originPrice": 38900,
+              "discount": 66,
+              "tag": "66% 특가 · ★4.4",
+              "rating": 4.4,
+              "reviews": 23817,
+              "url": "https://toss.shopping/_m/zfWNHstg",
+              "image": "assets/2026-12-11/thumb/am-toss-4-gamjatang.jpg",
+              "card": "assets/2026-12-11/am-toss-4-gamjatang.png"
+            },
+            {
+              "brand": "바리스타룰스",
+              "title": "원데이 무라벨 아메리카노, 350ml, 20개",
+              "price": 16900,
+              "originPrice": 50000,
+              "discount": 66,
+              "tag": "66% 특가 · 지금 30일 내 최저가",
+              "rating": 4.8,
+              "reviews": 24842,
+              "url": "https://toss.shopping/_m/zyX2xS0C",
+              "image": "assets/2026-12-11/thumb/am-toss-5-coffee.jpg",
+              "card": "assets/2026-12-11/am-toss-5-coffee.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "골드박스 할인 상위 — 청소티슈·치약·크림·세탁세제·커피믹스",
+          "items": [
+            {
+              "brand": "스카트",
+              "title": "유리 거울 세정 청소티슈, 4개",
+              "price": 6770,
+              "originPrice": 23600,
+              "discount": 71,
+              "tag": "71% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 37724,
+              "url": "https://link.coupang.com/a/jnD0TCJ2o8",
+              "image": "assets/2026-12-11/thumb/am-cp-1-glassclean.jpg",
+              "card": "assets/2026-12-11/am-cp-1-glassclean.png"
+            },
+            {
+              "brand": "2080",
+              "title": "퓨어치약 핑크마일드민트향, 150g, 6개",
+              "price": 5850,
+              "originPrice": 18000,
+              "discount": 67,
+              "tag": "67% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 118676,
+              "url": "https://link.coupang.com/a/jnD1LAMgQS",
+              "image": "assets/2026-12-11/thumb/am-cp-2-toothpaste.jpg",
+              "card": "assets/2026-12-11/am-cp-2-toothpaste.png"
+            },
+            {
+              "brand": "닥터지",
+              "title": "블랙 스네일 크림 듀오, 50ml, 2개",
+              "price": 19600,
+              "originPrice": 54000,
+              "discount": 63,
+              "tag": "63% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 97017,
+              "url": "https://link.coupang.com/a/jnD3aro1Ei",
+              "image": "assets/2026-12-11/thumb/am-cp-3-cream.jpg",
+              "card": "assets/2026-12-11/am-cp-3-cream.png"
+            },
+            {
+              "brand": "피지",
+              "title": "모락셀라 냄새제거 세탁세제, 2.1L, 1개",
+              "price": 12300,
+              "originPrice": 30900,
+              "discount": 60,
+              "tag": "60% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 38594,
+              "url": "https://link.coupang.com/a/jnD3P3Um8O",
+              "image": "assets/2026-12-11/thumb/am-cp-4-detergent.jpg",
+              "card": "assets/2026-12-11/am-cp-4-detergent.png"
+            },
+            {
+              "brand": "스타벅스",
+              "title": "미디엄 로스트 아메리카노 커피믹스, 30개입",
+              "price": 6970,
+              "originPrice": 12590,
+              "discount": 44,
+              "tag": "44% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 37951,
+              "url": "https://link.coupang.com/a/jnD4wj7jfU",
+              "image": "assets/2026-12-11/thumb/am-cp-5-starbucks.jpg",
+              "card": "assets/2026-12-11/am-cp-5-starbucks.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "label": "12/10 (목)",
       "summary": "토스쇼핑 특가 10선(최대 86%) · 쿠팡 골드박스 특가 10선(최대 74%) — 07:30 출근길 + 17:30 퇴근길",
