@@ -19,7 +19,7 @@
     {
       "date": "2026-12-10",
       "label": "12/10 (목)",
-      "summary": "토스쇼핑 특가 5선(최대 86%) · 쿠팡 골드박스 특가 5선(최대 74%) — 07:30 출근길 회차",
+      "summary": "토스쇼핑 특가 10선(최대 86%) · 쿠팡 골드박스 특가 10선(최대 74%) — 07:30 출근길 + 17:30 퇴근길",
       "groups": [
         {
           "platform": "toss",
@@ -162,6 +162,150 @@
               "url": "https://link.coupang.com/a/jlYMMV9B48",
               "image": "assets/2026-12-10/thumb/am-cp-5-humidifier.jpg",
               "card": "assets/2026-12-10/am-cp-5-humidifier.png"
+            }
+          ]
+        },
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "퇴근길 저녁·장바구니 — 진미채·ABC주스·매콤 넓적다리·애사비·쌀",
+          "items": [
+            {
+              "brand": "바다안",
+              "title": "국내가공 진미채, 200g, 3개",
+              "price": 16900,
+              "originPrice": 44700,
+              "discount": 62,
+              "tag": "62% 특가 · ★4.6",
+              "rating": 4.6,
+              "reviews": 2061,
+              "url": "https://toss.shopping/_m/LH8n2ev1",
+              "image": "assets/2026-12-10/thumb/pm-toss-1-jinmi.jpg",
+              "card": "assets/2026-12-10/pm-toss-1-jinmi.png"
+            },
+            {
+              "brand": "예진원",
+              "title": "국내산 ABC주스, 80ml, 100개",
+              "price": 21900,
+              "originPrice": 42500,
+              "discount": 48,
+              "tag": "48% 특가 · ★4.6",
+              "rating": 4.6,
+              "reviews": 11565,
+              "url": "https://toss.shopping/_m/LMttN2jl",
+              "image": "assets/2026-12-10/thumb/pm-toss-2-abc.jpg",
+              "card": "assets/2026-12-10/pm-toss-2-abc.png"
+            },
+            {
+              "brand": "매콤",
+              "title": "넓적다리, 1.25kg, 1팩",
+              "price": 18900,
+              "originPrice": 35000,
+              "discount": 46,
+              "tag": "46% 특가 · ★4.8",
+              "rating": 4.8,
+              "reviews": 1818,
+              "url": "https://toss.shopping/_m/REdm3PRn",
+              "image": "assets/2026-12-10/thumb/pm-toss-3-chicken.jpg",
+              "card": "assets/2026-12-10/pm-toss-3-chicken.png"
+            },
+            {
+              "brand": "웅진식품",
+              "title": "애사비 오리지널, 500ml, 24개",
+              "price": 15900,
+              "originPrice": 28900,
+              "discount": 44,
+              "tag": "44% 특가 · ★4.8",
+              "rating": 4.8,
+              "reviews": 3624,
+              "url": "https://toss.shopping/_m/hzzud8vb",
+              "image": "assets/2026-12-10/thumb/pm-toss-4-essabi.jpg",
+              "card": "assets/2026-12-10/pm-toss-4-essabi.png"
+            },
+            {
+              "brand": "농협안심",
+              "title": "탄탄대로쌀 새청무, 10kg, 1개",
+              "price": 31800,
+              "originPrice": 56000,
+              "discount": 43,
+              "tag": "43% 특가 · ★4.6",
+              "rating": 4.6,
+              "reviews": 9533,
+              "url": "https://toss.shopping/_m/nkRY2HBw",
+              "image": "assets/2026-12-10/thumb/pm-toss-5-rice.jpg",
+              "card": "assets/2026-12-10/pm-toss-5-rice.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "골드박스 — 벨킨 충전 스탠드·폰타나 수프·모모야 라유·웰라쥬 앰플·경추베개",
+          "items": [
+            {
+              "brand": "벨킨",
+              "title": "부스트업 프로 Qi2 15W 3in1 무선 충전 스탠드",
+              "price": 79900,
+              "originPrice": 224000,
+              "discount": 64,
+              "tag": "64% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 429,
+              "url": "https://link.coupang.com/a/jmFLPuaqXc",
+              "image": "assets/2026-12-10/thumb/pm-cp-1-belkin.jpg",
+              "card": "assets/2026-12-10/pm-cp-1-belkin.png"
+            },
+            {
+              "brand": "폰타나",
+              "title": "그릴드 머쉬룸 크림 수프 180g 10p + 크루통 세트",
+              "price": 13670,
+              "originPrice": 34800,
+              "discount": 60,
+              "tag": "60% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 17084,
+              "url": "https://link.coupang.com/a/jmFNbxpn8S",
+              "image": "assets/2026-12-10/thumb/pm-cp-2-soup.jpg",
+              "card": "assets/2026-12-10/pm-cp-2-soup.png"
+            },
+            {
+              "brand": "모모야",
+              "title": "스파이시 매운 라유, 105g, 3개",
+              "price": 9760,
+              "originPrice": 19140,
+              "discount": 49,
+              "tag": "49% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 833,
+              "url": "https://link.coupang.com/a/jmFN3K5jqK",
+              "image": "assets/2026-12-10/thumb/pm-cp-3-rayu.jpg",
+              "card": "assets/2026-12-10/pm-cp-3-rayu.png"
+            },
+            {
+              "brand": "웰라쥬",
+              "title": "리얼 히알루로닉 블루 앰플, 100ml, 1개",
+              "price": 14830,
+              "originPrice": 28000,
+              "discount": 47,
+              "tag": "47% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 27234,
+              "url": "https://link.coupang.com/a/jmFO1Tt06m",
+              "image": "assets/2026-12-10/thumb/pm-cp-4-ampoule.jpg",
+              "card": "assets/2026-12-10/pm-cp-4-ampoule.png"
+            },
+            {
+              "brand": "그린모먼트랩",
+              "title": "목주름 케어 경추베개 울플렉스, 크림베이지, 1개",
+              "price": 29900,
+              "originPrice": 55000,
+              "discount": 45,
+              "tag": "45% 특가 · ★4.5",
+              "rating": 4.5,
+              "reviews": 344,
+              "url": "https://link.coupang.com/a/jmFPOVP09c",
+              "image": "assets/2026-12-10/thumb/pm-cp-5-pillow.jpg",
+              "card": "assets/2026-12-10/pm-cp-5-pillow.png"
             }
           ]
         }
