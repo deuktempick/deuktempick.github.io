@@ -17,6 +17,157 @@
   },
   "days": [
     {
+      "date": "2026-12-12",
+      "label": "12/12 (토)",
+      "summary": "토스쇼핑 특가 5선(최대 90%) · 쿠팡 골드박스 특가 5선(최대 54%) — 07:30 출근길 회차",
+      "groups": [
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "아이크림·감귤·사골곰탕·디퓨저·우유 — 할인율 90~54% 상위",
+          "items": [
+            {
+              "brand": "앙쥬",
+              "title": "스네일 아이크림, 27g, 10개",
+              "price": 9390,
+              "originPrice": 99000,
+              "discount": 90,
+              "tag": "90% 특가 · 지금 30일 내 최저가",
+              "rating": 4.6,
+              "reviews": 207,
+              "url": "https://toss.shopping/_m/ha2WJHnf",
+              "image": "assets/2026-12-12/thumb/am-toss-1-ange.jpg",
+              "card": "assets/2026-12-12/am-toss-1-ange.png"
+            },
+            {
+              "brand": "제주 효돈",
+              "title": "타이벡 감귤, 10kg, 1박스",
+              "price": 10600,
+              "originPrice": 49900,
+              "discount": 78,
+              "tag": "78% 특가 · 선착순특가",
+              "rating": 3.7,
+              "reviews": 672,
+              "url": "https://toss.shopping/_m/x867Kdat",
+              "image": "assets/2026-12-12/thumb/am-toss-2-tangerine.jpg",
+              "card": "assets/2026-12-12/am-toss-2-tangerine.png"
+            },
+            {
+              "brand": "교동",
+              "title": "사골곰탕, 500g, 18개",
+              "price": 13000,
+              "originPrice": 54000,
+              "discount": 75,
+              "tag": "75% 특가 · 지금 30일 내 최저가",
+              "rating": 4.6,
+              "reviews": 3753,
+              "url": "https://toss.shopping/_m/XEM3ypW2",
+              "image": "assets/2026-12-12/thumb/am-toss-3-gomtang.jpg",
+              "card": "assets/2026-12-12/am-toss-3-gomtang.png"
+            },
+            {
+              "brand": "플로캄",
+              "title": "시그니처 디퓨저 선물세트, 밤쉘, 519ml, 2개입",
+              "price": 12010,
+              "originPrice": 38900,
+              "discount": 69,
+              "tag": "69% 특가 · 선착순특가",
+              "rating": 4.5,
+              "reviews": 160,
+              "url": "https://toss.shopping/_m/3qVY6sDb",
+              "image": "assets/2026-12-12/thumb/am-toss-4-diffuser.jpg",
+              "card": "assets/2026-12-12/am-toss-4-diffuser.png"
+            },
+            {
+              "brand": "배스킨라빈스",
+              "title": "베리베리 스트로베리 우유, 190ml, 24개",
+              "price": 10900,
+              "originPrice": 24000,
+              "discount": 54,
+              "tag": "54% 특가 · 지금 30일 내 최저가",
+              "rating": 4.7,
+              "reviews": 5160,
+              "url": "https://toss.shopping/_m/v48X51Eg",
+              "image": "assets/2026-12-12/thumb/am-toss-5-milk.jpg",
+              "card": "assets/2026-12-12/am-toss-5-milk.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "골드박스 할인 상위 — 그래놀라·테이프·필링패드·제육볶음·훈제오리",
+          "items": [
+            {
+              "brand": "포스트",
+              "title": "크랜베리 아몬드 그래놀라, 500g, 2개",
+              "price": 8160,
+              "originPrice": 17800,
+              "discount": 54,
+              "tag": "54% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 141169,
+              "url": "https://link.coupang.com/a/jpi4xkOL1w",
+              "image": "assets/2026-12-12/thumb/am-cp-1-granola.jpg",
+              "card": "assets/2026-12-12/am-cp-1-granola.png"
+            },
+            {
+              "brand": "스카치",
+              "title": "투명 테이프 550 리필 18mm x 20m, 8개",
+              "price": 8250,
+              "originPrice": 17600,
+              "discount": 53,
+              "tag": "53% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 14306,
+              "url": "https://link.coupang.com/a/jpi5wEuIF2",
+              "image": "assets/2026-12-12/thumb/am-cp-2-tape.jpg",
+              "card": "assets/2026-12-12/am-cp-2-tape.png"
+            },
+            {
+              "brand": "셀리맥스",
+              "title": "어성초 BHA 지우개 필링 패드, 60매입, 125ml, 2개",
+              "price": 17620,
+              "originPrice": 34000,
+              "discount": 48,
+              "tag": "48% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 66836,
+              "url": "https://link.coupang.com/a/jpi1OkqEYm",
+              "image": "assets/2026-12-12/thumb/am-cp-3-pad.jpg",
+              "card": "assets/2026-12-12/am-cp-3-pad.png"
+            },
+            {
+              "brand": "곰곰",
+              "title": "돼지고기 목전지 제육볶음용 (냉동), 1kg",
+              "price": 10790,
+              "originPrice": 20000,
+              "discount": 46,
+              "tag": "46% 특가 · ★4.5",
+              "rating": 4.5,
+              "reviews": 19781,
+              "url": "https://link.coupang.com/a/jpi6DNeS2m",
+              "image": "assets/2026-12-12/thumb/am-cp-4-pork.jpg",
+              "card": "assets/2026-12-12/am-cp-4-pork.png"
+            },
+            {
+              "brand": "다향",
+              "title": "1등급 훈제오리, 300g, 2개",
+              "price": 10180,
+              "originPrice": 16900,
+              "discount": 39,
+              "tag": "39% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 345056,
+              "url": "https://link.coupang.com/a/jpi9f54fE4",
+              "image": "assets/2026-12-12/thumb/am-cp-5-duck.jpg",
+              "card": "assets/2026-12-12/am-cp-5-duck.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "label": "12/11 (금)",
       "summary": "토스쇼핑 특가 10선(최대 85%) · 쿠팡 골드박스 특가 10선(최대 71%) — 07:30 출근길 + 17:30 퇴근길",
