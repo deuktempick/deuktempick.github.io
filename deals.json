@@ -19,12 +19,12 @@
     {
       "date": "2026-12-11",
       "label": "12/11 (금)",
-      "summary": "토스쇼핑 특가 5선(최대 85%) · 쿠팡 골드박스 특가 5선(최대 71%) — 07:30 출근길 회차",
+      "summary": "토스쇼핑 특가 10선(최대 85%) · 쿠팡 골드박스 특가 10선(최대 71%) — 07:30 출근길 + 17:30 퇴근길",
       "groups": [
         {
           "platform": "toss",
           "platformName": "토스쇼핑",
-          "note": "겨울 생필품·먹거리 — 폼클렌징·섬유향수·칼집돼지·감자탕·커피",
+          "note": "겨울 생필품·먹거리 — 폼클렌징·섬유향수·칼집돼지·감자탕·커피 / 저녁: 골드키위·생선까스·감자·생수·키친타올",
           "items": [
             {
               "brand": "록키스",
@@ -90,13 +90,78 @@
               "url": "https://toss.shopping/_m/zyX2xS0C",
               "image": "assets/2026-12-11/thumb/am-toss-5-coffee.jpg",
               "card": "assets/2026-12-11/am-toss-5-coffee.png"
+            },
+            {
+              "brand": "프로프룻",
+              "title": "국내산 골드키위, 특대과, 2kg, 1박스",
+              "price": 11800,
+              "originPrice": 49900,
+              "discount": 76,
+              "tag": "76% 특가 · 지금 30일 내 최저가",
+              "rating": 4.2,
+              "reviews": 3440,
+              "url": "https://toss.shopping/_m/fPWJ1BWi",
+              "image": "assets/2026-12-11/thumb/pm-toss-1-kiwi.jpg",
+              "card": "assets/2026-12-11/pm-toss-1-kiwi.png"
+            },
+            {
+              "brand": "푸드앳홈",
+              "title": "냉동 생선까스, 1kg, 1팩",
+              "price": 7500,
+              "originPrice": 19900,
+              "discount": 62,
+              "tag": "62% 특가 · 지금 30일 내 최저가",
+              "rating": 4.3,
+              "reviews": 3800,
+              "url": "https://toss.shopping/_m/ZOc5nZAg",
+              "image": "assets/2026-12-11/thumb/pm-toss-2-fishcutlet.jpg",
+              "card": "assets/2026-12-11/pm-toss-2-fishcutlet.png"
+            },
+            {
+              "brand": "강원도",
+              "title": "햇 두백감자, 중, 산지직송, 3kg, 1박스",
+              "price": 5300,
+              "originPrice": 13000,
+              "discount": 59,
+              "tag": "59% 특가 · 지금 30일 내 최저가",
+              "rating": 4.3,
+              "reviews": 181,
+              "url": "https://toss.shopping/_m/3rzK8EXd",
+              "image": "assets/2026-12-11/thumb/pm-toss-3-potato.jpg",
+              "card": "assets/2026-12-11/pm-toss-3-potato.png"
+            },
+            {
+              "brand": "에브리워터",
+              "title": "무라벨 생수, 500ml, 80개",
+              "price": 13190,
+              "originPrice": 29000,
+              "discount": 54,
+              "tag": "54% 특가 · 선착순특가",
+              "rating": 4.8,
+              "reviews": 2127,
+              "url": "https://toss.shopping/_m/REJLwwZw",
+              "image": "assets/2026-12-11/thumb/pm-toss-4-water.jpg",
+              "card": "assets/2026-12-11/pm-toss-4-water.png"
+            },
+            {
+              "brand": "Clear",
+              "title": "한장씩 쏙쏙 뽑히는 키친타올, 100매, 3겹, 12팩",
+              "price": 8000,
+              "originPrice": 14900,
+              "discount": 46,
+              "tag": "46% 특가 · 지금 30일 내 최저가",
+              "rating": 4.8,
+              "reviews": 5697,
+              "url": "https://toss.shopping/_m/ZIIzHEOB",
+              "image": "assets/2026-12-11/thumb/pm-toss-5-kitchentowel.jpg",
+              "card": "assets/2026-12-11/pm-toss-5-kitchentowel.png"
             }
           ]
         },
         {
           "platform": "coupang",
           "platformName": "쿠팡",
-          "note": "골드박스 할인 상위 — 청소티슈·치약·크림·세탁세제·커피믹스",
+          "note": "골드박스 할인 상위 — 청소티슈·치약·크림·세탁세제·커피믹스 / 저녁: 물티슈·김치통·재래김·의자·이어폰",
           "items": [
             {
               "brand": "스카트",
@@ -162,6 +227,71 @@
               "url": "https://link.coupang.com/a/jnD4wj7jfU",
               "image": "assets/2026-12-11/thumb/am-cp-5-starbucks.jpg",
               "card": "assets/2026-12-11/am-cp-5-starbucks.png"
+            },
+            {
+              "brand": "코멧",
+              "title": "시그니처 아기물티슈 엠보싱 캡형, 100매, 10개",
+              "price": 9990,
+              "originPrice": 23900,
+              "discount": 58,
+              "tag": "58% 특가 · 골드박스",
+              "rating": 5.0,
+              "reviews": 300934,
+              "url": "https://link.coupang.com/a/jok5KQd3OS",
+              "image": "assets/2026-12-11/thumb/pm-cp-1-wipes.jpg",
+              "card": "assets/2026-12-11/pm-cp-1-wipes.png"
+            },
+            {
+              "brand": "까사베니",
+              "title": "연마제 없는 스테인레스 김치통, 2.8L, 1개",
+              "price": 10990,
+              "originPrice": 26000,
+              "discount": 57,
+              "tag": "57% 특가 · 골드박스",
+              "rating": 4.5,
+              "reviews": 14597,
+              "url": "https://link.coupang.com/a/jok9gH9k2C",
+              "image": "assets/2026-12-11/thumb/pm-cp-2-kimchi.jpg",
+              "card": "assets/2026-12-11/pm-cp-2-kimchi.png"
+            },
+            {
+              "brand": "대천김",
+              "title": "재래김, 22g, 10개",
+              "price": 13900,
+              "originPrice": 29000,
+              "discount": 52,
+              "tag": "52% 특가 · 골드박스",
+              "rating": 4.5,
+              "reviews": 74949,
+              "url": "https://link.coupang.com/a/jolafbQriS",
+              "image": "assets/2026-12-11/thumb/pm-cp-3-gim.jpg",
+              "card": "assets/2026-12-11/pm-cp-3-gim.png"
+            },
+            {
+              "brand": "키루에",
+              "title": "메쉬 컴퓨터의자, 블랙",
+              "price": 43220,
+              "originPrice": 81000,
+              "discount": 46,
+              "tag": "46% 특가 · 골드박스",
+              "rating": 4.5,
+              "reviews": 1465,
+              "url": "https://link.coupang.com/a/jok7FifzVc",
+              "image": "assets/2026-12-11/thumb/pm-cp-4-chair.jpg",
+              "card": "assets/2026-12-11/pm-cp-4-chair.png"
+            },
+            {
+              "brand": "아이리버",
+              "title": "골전도 블루투스 이어폰 IB-GX1, 블랙",
+              "price": 37900,
+              "originPrice": 69900,
+              "discount": 45,
+              "tag": "45% 특가 · 골드박스",
+              "rating": 4.5,
+              "reviews": 1684,
+              "url": "https://link.coupang.com/a/jolbbxUMKq",
+              "image": "assets/2026-12-11/thumb/pm-cp-5-earphone.jpg",
+              "card": "assets/2026-12-11/pm-cp-5-earphone.png"
             }
           ]
         }
