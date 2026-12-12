@@ -17,6 +17,157 @@
   },
   "days": [
     {
+      "date": "2026-12-13",
+      "label": "12/13 (일)",
+      "summary": "토스쇼핑 선착순특가 5선(최대 64%) · 쿠팡 골드박스 특가 5선(최대 63%) — 07:30 출근길 회차",
+      "groups": [
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "할리스 커피·군밤·욕실청소·기모스타킹·동그랑땡 — 할인율 64~44% 상위",
+          "items": [
+            {
+              "brand": "할리스",
+              "title": "바닐라 딜라이트 로우슈거, 450ml, 24개",
+              "price": 27400,
+              "originPrice": 76800,
+              "discount": 64,
+              "tag": "64% 특가 · 지금 30일 내 최저가",
+              "rating": 4.8,
+              "reviews": 2628,
+              "url": "https://toss.shopping/_m/ngjwklOl",
+              "image": "assets/2026-12-13/thumb/am-toss-1-hollys.jpg",
+              "card": "assets/2026-12-13/am-toss-1-hollys.png"
+            },
+            {
+              "brand": "산과들에",
+              "title": "윤서의달밤, 30g, 20봉",
+              "price": 11300,
+              "originPrice": 25900,
+              "discount": 56,
+              "tag": "56% 특가 · 선착순특가",
+              "rating": 4.7,
+              "reviews": 1914,
+              "url": "https://toss.shopping/_m/1iqoLpiy",
+              "image": "assets/2026-12-13/thumb/am-toss-2-bam.jpg",
+              "card": "assets/2026-12-13/am-toss-2-bam.png"
+            },
+            {
+              "brand": "유한락스",
+              "title": "욕실청소용, 900ml, 4개",
+              "price": 13900,
+              "originPrice": 31000,
+              "discount": 55,
+              "tag": "55% 특가 · 지금 30일 내 최저가",
+              "rating": 4.7,
+              "reviews": 110,
+              "url": "https://toss.shopping/_m/9ux4FO48",
+              "image": "assets/2026-12-13/thumb/am-toss-3-rax.jpg",
+              "card": "assets/2026-12-13/am-toss-3-rax.png"
+            },
+            {
+              "brand": "AURELIE",
+              "title": "기모 유발 스타킹, 블랙, FREE, 2개",
+              "price": 6600,
+              "originPrice": 14900,
+              "discount": 55,
+              "tag": "55% 특가 · 지금 30일 내 최저가",
+              "rating": 4.4,
+              "reviews": 86,
+              "url": "https://toss.shopping/_m/ZWnoDc0f",
+              "image": "assets/2026-12-13/thumb/am-toss-4-stocking.jpg",
+              "card": "assets/2026-12-13/am-toss-4-stocking.png"
+            },
+            {
+              "brand": "셰프초이스",
+              "title": "동그랑땡, 2kg, 1개",
+              "price": 14400,
+              "originPrice": 25900,
+              "discount": 44,
+              "tag": "44% 특가 · 지금 30일 내 최저가",
+              "rating": 4.7,
+              "reviews": 996,
+              "url": "https://toss.shopping/_m/3ZctvZB",
+              "image": "assets/2026-12-13/thumb/am-toss-5-ddong.jpg",
+              "card": "assets/2026-12-13/am-toss-5-ddong.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "골드박스 할인 상위 — 레몬주스·욕실클리너·화장지·커버팩트·건전지",
+          "items": [
+            {
+              "brand": "유로푸드",
+              "title": "유기농 레몬주스, 500ml, 2개",
+              "price": 8790,
+              "originPrice": 24000,
+              "discount": 63,
+              "tag": "63% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 60083,
+              "url": "https://link.coupang.com/a/jqXRUEulTU",
+              "image": "assets/2026-12-13/thumb/am-cp-1-lemon.jpg",
+              "card": "assets/2026-12-13/am-cp-1-lemon.png"
+            },
+            {
+              "brand": "홈스타",
+              "title": "핑크파워 욕실 찌든때 클리너, 750ml, 2개",
+              "price": 9300,
+              "originPrice": 21800,
+              "discount": 57,
+              "tag": "57% 특가 · ★4.5",
+              "rating": 4.5,
+              "reviews": 24954,
+              "url": "https://link.coupang.com/a/jqXTwr9ULQ",
+              "image": "assets/2026-12-13/thumb/am-cp-2-homestar.jpg",
+              "card": "assets/2026-12-13/am-cp-2-homestar.png"
+            },
+            {
+              "brand": "깨끗한나라",
+              "title": "순수 시그니처 3겹 롤화장지, 27m, 30개입",
+              "price": 13100,
+              "originPrice": 27900,
+              "discount": 53,
+              "tag": "53% 특가 · ★4.5",
+              "rating": 4.5,
+              "reviews": 189676,
+              "url": "https://link.coupang.com/a/jqXVddUIp2",
+              "image": "assets/2026-12-13/thumb/am-cp-3-tissue.jpg",
+              "card": "assets/2026-12-13/am-cp-3-tissue.png"
+            },
+            {
+              "brand": "에이지투웨니스",
+              "title": "시그니처 에센스 커버 팩트 인텐스, 케이스+리필 2p, 21호",
+              "price": 23700,
+              "originPrice": 40000,
+              "discount": 40,
+              "tag": "40% 특가 · ★4.5",
+              "rating": 4.5,
+              "reviews": 58012,
+              "url": "https://link.coupang.com/a/jqXWzQEgGy",
+              "image": "assets/2026-12-13/thumb/am-cp-4-age20s.jpg",
+              "card": "assets/2026-12-13/am-cp-4-age20s.png"
+            },
+            {
+              "brand": "듀라셀",
+              "title": "알카라인 딜리버리팩 AA 건전지, 12개입",
+              "price": 8310,
+              "originPrice": 12990,
+              "discount": 36,
+              "tag": "36% 특가 · ★4.8",
+              "rating": 4.8,
+              "reviews": 3211,
+              "url": "https://link.coupang.com/a/jqXXZ0rWi4",
+              "image": "assets/2026-12-13/thumb/am-cp-5-duracell.jpg",
+              "card": "assets/2026-12-13/am-cp-5-duracell.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "label": "12/12 (토)",
       "summary": "토스쇼핑 특가 5선(최대 90%) · 쿠팡 골드박스 특가 5선(최대 54%) — 07:30 출근길 회차",
