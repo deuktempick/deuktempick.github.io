@@ -19,7 +19,7 @@
     {
       "date": "2026-12-13",
       "label": "12/13 (일)",
-      "summary": "토스쇼핑 선착순특가 5선(최대 64%) · 쿠팡 골드박스 특가 5선(최대 63%) — 07:30 출근길 회차",
+      "summary": "출근길 10건 + 퇴근길 10건 (토스쇼핑 선착순특가 · 쿠팡 골드박스)",
       "groups": [
         {
           "platform": "toss",
@@ -162,6 +162,150 @@
               "url": "https://link.coupang.com/a/jqXXZ0rWi4",
               "image": "assets/2026-12-13/thumb/am-cp-5-duracell.jpg",
               "card": "assets/2026-12-13/am-cp-5-duracell.png"
+            }
+          ]
+        },
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "퇴근길 특가 · 아르간 오일·겨울 양말·돈까스·소불고기·밀폐용기 — 할인율 70~36% 상위",
+          "items": [
+            {
+              "brand": "JHP",
+              "title": "아르간 헤어 에센스 오일, 120ml, 2개",
+              "price": 17800,
+              "originPrice": 60000,
+              "discount": 70,
+              "tag": "70% 특가 · ★4.6",
+              "rating": 4.6,
+              "reviews": 1610,
+              "url": "https://toss.shopping/_m/1OpgDemA",
+              "image": "assets/2026-12-13/thumb/pm-toss-1-jhp.jpg",
+              "card": "assets/2026-12-13/pm-toss-1-jhp.png"
+            },
+            {
+              "brand": "여성 중목 양말",
+              "title": "브라운, FREE(220-250mm), 5켤레, 1세트",
+              "price": 8790,
+              "originPrice": 24900,
+              "discount": 64,
+              "tag": "64% 특가 · ★4.4",
+              "rating": 4.4,
+              "reviews": 652,
+              "url": "https://toss.shopping/_m/lpd4Tfr6",
+              "image": "assets/2026-12-13/thumb/pm-toss-2-socks.jpg",
+              "card": "assets/2026-12-13/pm-toss-2-socks.png"
+            },
+            {
+              "brand": "소소락",
+              "title": "시대 순살 돈까스, 130g, 10개",
+              "price": 14155,
+              "originPrice": 28900,
+              "discount": 51,
+              "tag": "51% 특가 · ★4.4",
+              "rating": 4.4,
+              "reviews": 1823,
+              "url": "https://toss.shopping/_m/jAjaDCba",
+              "image": "assets/2026-12-13/thumb/pm-toss-3-donkatsu.jpg",
+              "card": "assets/2026-12-13/pm-toss-3-donkatsu.png"
+            },
+            {
+              "brand": "사리원",
+              "title": "소불고기, 500g, 2팩",
+              "price": 11300,
+              "originPrice": 19900,
+              "discount": 43,
+              "tag": "43% 특가 · ★4.4",
+              "rating": 4.4,
+              "reviews": 5051,
+              "url": "https://toss.shopping/_m/Fgf9kP9k",
+              "image": "assets/2026-12-13/thumb/pm-toss-4-bulgogi.jpg",
+              "card": "assets/2026-12-13/pm-toss-4-bulgogi.png"
+            },
+            {
+              "brand": "나누담",
+              "title": "물받이 밀폐용기, 3L, 2개",
+              "price": 8500,
+              "originPrice": 13400,
+              "discount": 36,
+              "tag": "36% 특가 · ★4.7",
+              "rating": 4.7,
+              "reviews": 5457,
+              "url": "https://toss.shopping/_m/dgfu6eVs",
+              "image": "assets/2026-12-13/thumb/pm-toss-5-container.jpg",
+              "card": "assets/2026-12-13/pm-toss-5-container.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "골드박스 퇴근길 특가 · 수면양말·수세미·전동드라이버·프라이팬·로션",
+          "items": [
+            {
+              "brand": "양과말",
+              "title": "털빠짐없는 무압박 수면양말 4P",
+              "price": 6550,
+              "originPrice": 31900,
+              "discount": 79,
+              "tag": "79% 특가 · ★4.5",
+              "rating": 4.5,
+              "reviews": 351,
+              "url": "https://link.coupang.com/a/jrEyijA53k",
+              "image": "assets/2026-12-13/thumb/pm-cp-1-sleepsocks.jpg",
+              "card": "assets/2026-12-13/pm-cp-1-sleepsocks.png"
+            },
+            {
+              "brand": "스카치브라이트",
+              "title": "제로 스크래치 스펀지 수세미, 10개입",
+              "price": 8590,
+              "originPrice": 32250,
+              "discount": 73,
+              "tag": "73% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 12711,
+              "url": "https://link.coupang.com/a/jrExuvFx6a",
+              "image": "assets/2026-12-13/thumb/pm-cp-2-scrub.jpg",
+              "card": "assets/2026-12-13/pm-cp-2-scrub.png"
+            },
+            {
+              "brand": "스탠맨",
+              "title": "C타입충전 리튬이온 전동 드라이버, 1개",
+              "price": 14470,
+              "originPrice": 33900,
+              "discount": 57,
+              "tag": "57% 특가 · ★4.5",
+              "rating": 4.5,
+              "reviews": 10197,
+              "url": "https://link.coupang.com/a/jrEy2BaF4e",
+              "image": "assets/2026-12-13/thumb/pm-cp-3-driver.jpg",
+              "card": "assets/2026-12-13/pm-cp-3-driver.png"
+            },
+            {
+              "brand": "알텐바흐",
+              "title": "인덕션 헥사 통5중 스텐 프라이팬, 26cm",
+              "price": 32980,
+              "originPrice": 70970,
+              "discount": 53,
+              "tag": "53% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 9228,
+              "url": "https://link.coupang.com/a/jrEzQB7wpU",
+              "image": "assets/2026-12-13/thumb/pm-cp-4-pan.jpg",
+              "card": "assets/2026-12-13/pm-cp-4-pan.png"
+            },
+            {
+              "brand": "일리윤",
+              "title": "세라마이드 아토 로션 무향, 508ml",
+              "price": 12620,
+              "originPrice": 19500,
+              "discount": 35,
+              "tag": "35% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 152408,
+              "url": "https://link.coupang.com/a/jrEAy3UcRo",
+              "image": "assets/2026-12-13/thumb/pm-cp-5-lotion.jpg",
+              "card": "assets/2026-12-13/pm-cp-5-lotion.png"
             }
           ]
         }
