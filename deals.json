@@ -17,6 +17,157 @@
   },
   "days": [
     {
+      "date": "2026-12-14",
+      "label": "12/14 (월)",
+      "summary": "토스쇼핑 특가 5선(최대 81%) · 쿠팡 골드박스 특가 5선(최대 76%) — 07:30 출근길 회차",
+      "groups": [
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "출근길 특가 · 가죽벨트·충전기·삼겹·패치·두텁떡 — 할인율 81~55% 상위",
+          "items": [
+            {
+              "brand": "하니모아",
+              "title": "모던터치 가죽 벨트, 블랙+브라운, 100cm, 2개",
+              "price": 8700,
+              "originPrice": 47600,
+              "discount": 81,
+              "tag": "81% 특가 · ★4.4",
+              "rating": 4.4,
+              "reviews": 1110,
+              "url": "https://toss.shopping/_m/DiCCplPb",
+              "image": "assets/2026-12-14/thumb/am-toss-1-belt.jpg",
+              "card": "assets/2026-12-14/am-toss-1-belt.png"
+            },
+            {
+              "brand": "뉴클",
+              "title": "팅글탱글 PD 20W 고속 충전기 + 60W 케이블, 레몬, 1m",
+              "price": 6550,
+              "originPrice": 29900,
+              "discount": 78,
+              "tag": "78% 특가 · ★4.6",
+              "rating": 4.6,
+              "reviews": 173,
+              "url": "https://toss.shopping/_m/J7iBMwjy",
+              "image": "assets/2026-12-14/thumb/am-toss-2-charger.jpg",
+              "card": "assets/2026-12-14/am-toss-2-charger.png"
+            },
+            {
+              "brand": "대한농부들",
+              "title": "일품삼겹 구이용, 4kg, 1팩",
+              "price": 32165,
+              "originPrice": 119000,
+              "discount": 72,
+              "tag": "72% 특가 · ★4.4",
+              "rating": 4.4,
+              "reviews": 211,
+              "url": "https://toss.shopping/_m/fpnBmEAa",
+              "image": "assets/2026-12-14/thumb/am-toss-3-samgyup.jpg",
+              "card": "assets/2026-12-14/am-toss-3-samgyup.png"
+            },
+            {
+              "brand": "라오메뜨",
+              "title": "전설의패치 레전드 준대형, 40매, 1개",
+              "price": 7900,
+              "originPrice": 20000,
+              "discount": 60,
+              "tag": "60% 특가 · ★4.4",
+              "rating": 4.4,
+              "reviews": 13357,
+              "url": "https://toss.shopping/_m/hCoegTKC",
+              "image": "assets/2026-12-14/thumb/am-toss-4-patch.jpg",
+              "card": "assets/2026-12-14/am-toss-4-patch.png"
+            },
+            {
+              "brand": "쑥 두텁떡",
+              "title": "쑥 두텁떡, 1.8kg, 1박스",
+              "price": 12900,
+              "originPrice": 28900,
+              "discount": 55,
+              "tag": "55% 특가 · ★4.5",
+              "rating": 4.5,
+              "reviews": 6417,
+              "url": "https://toss.shopping/_m/X0H8B3i1",
+              "image": "assets/2026-12-14/thumb/am-toss-5-tteok.jpg",
+              "card": "assets/2026-12-14/am-toss-5-tteok.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "골드박스 할인 상위 — 깔창·클렌징밀크·세제·섬유유연제·두유",
+          "items": [
+            {
+              "brand": "핀솔",
+              "title": "족저근 푹신한 신발깔창, 2개, 블랙",
+              "price": 9310,
+              "originPrice": 39600,
+              "discount": 76,
+              "tag": "76% 특가 · ★4.5",
+              "rating": 4.5,
+              "reviews": 30430,
+              "url": "https://link.coupang.com/a/jsCCMlfGWy",
+              "image": "assets/2026-12-14/thumb/am-cp-1-insole.jpg",
+              "card": "assets/2026-12-14/am-cp-1-insole.png"
+            },
+            {
+              "brand": "듀이트리",
+              "title": "하이 아미노 올 클렌징 밀크, 200ml, 2개",
+              "price": 10020,
+              "originPrice": 38000,
+              "discount": 73,
+              "tag": "73% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 20553,
+              "url": "https://link.coupang.com/a/jsCDLtxqN2",
+              "image": "assets/2026-12-14/thumb/am-cp-2-duit.jpg",
+              "card": "assets/2026-12-14/am-cp-2-duit.png"
+            },
+            {
+              "brand": "리큐",
+              "title": "진한겔 하이브리드 드럼용 액상세제 리필, 2.1L, 4개",
+              "price": 11520,
+              "originPrice": 35600,
+              "discount": 67,
+              "tag": "67% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 64274,
+              "url": "https://link.coupang.com/a/jsCEL6M70S",
+              "image": "assets/2026-12-14/thumb/am-cp-3-riqu.jpg",
+              "card": "assets/2026-12-14/am-cp-3-riqu.png"
+            },
+            {
+              "brand": "르샤트라1802",
+              "title": "인퓨전 초고농축 섬유유연제 피오니부케향, 5.7L",
+              "price": 12830,
+              "originPrice": 36200,
+              "discount": 64,
+              "tag": "64% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 39722,
+              "url": "https://link.coupang.com/a/jsCFIuT09s",
+              "image": "assets/2026-12-14/thumb/am-cp-4-lesha.jpg",
+              "card": "assets/2026-12-14/am-cp-4-lesha.png"
+            },
+            {
+              "brand": "완전두유",
+              "title": "검은콩 17곡 고칼슘, 190ml, 60개",
+              "price": 18800,
+              "originPrice": 38400,
+              "discount": 51,
+              "tag": "51% 특가 · ★5.0",
+              "rating": 5.0,
+              "reviews": 68881,
+              "url": "https://link.coupang.com/a/jsCGFVZrYO",
+              "image": "assets/2026-12-14/thumb/am-cp-5-duyu.jpg",
+              "card": "assets/2026-12-14/am-cp-5-duyu.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "label": "12/13 (일)",
       "summary": "출근길 10건 + 퇴근길 10건 (토스쇼핑 선착순특가 · 쿠팡 골드박스)",
