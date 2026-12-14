@@ -19,7 +19,7 @@
     {
       "date": "2026-12-14",
       "label": "12/14 (월)",
-      "summary": "토스쇼핑 특가 5선(최대 81%) · 쿠팡 골드박스 특가 5선(최대 76%) — 07:30 출근길 회차",
+      "summary": "토스쇼핑·쿠팡 골드박스 특가 — 07:30 출근길 10건 · 17:30 퇴근길 10건",
       "groups": [
         {
           "platform": "toss",
@@ -162,6 +162,150 @@
               "url": "https://link.coupang.com/a/jsCGFVZrYO",
               "image": "assets/2026-12-14/thumb/am-cp-5-duyu.jpg",
               "card": "assets/2026-12-14/am-cp-5-duyu.png"
+            }
+          ]
+        },
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "퇴근길 특가 · 차량탈취제·유정란·참기름·캡슐세제·순살치킨 — 할인율 65~37% 상위",
+          "items": [
+            {
+              "brand": "메르헨트",
+              "title": "차량용 고체탈취제, 프레쉬 린넨, 250g, 2개",
+              "price": 13890,
+              "originPrice": 40000,
+              "discount": 65,
+              "tag": "65% 특가 · 지금 30일 내 최저가",
+              "rating": 4.6,
+              "reviews": 1609,
+              "url": "https://toss.shopping/_m/jxoiIgv1",
+              "image": "assets/2026-12-14/thumb/pm-toss-1-deodor.jpg",
+              "card": "assets/2026-12-14/pm-toss-1-deodor.png"
+            },
+            {
+              "brand": "산들내음",
+              "title": "산림방사 유정란, 난각번호 1번, 60구, 1박스",
+              "price": 26900,
+              "originPrice": 56900,
+              "discount": 52,
+              "tag": "52% 특가 · 지금 30일 내 최저가",
+              "rating": 4.5,
+              "reviews": 4129,
+              "url": "https://toss.shopping/_m/FfmVi5iu",
+              "image": "assets/2026-12-14/thumb/pm-toss-2-egg.jpg",
+              "card": "assets/2026-12-14/pm-toss-2-egg.png"
+            },
+            {
+              "brand": "고궁",
+              "title": "통참깨 참기름, 350ml, 2개",
+              "price": 14400,
+              "originPrice": 30000,
+              "discount": 52,
+              "tag": "52% 특가 · 지금 30일 내 최저가",
+              "rating": 4.5,
+              "reviews": 1856,
+              "url": "https://toss.shopping/_m/xQVFcrwq",
+              "image": "assets/2026-12-14/thumb/pm-toss-3-oil.jpg",
+              "card": "assets/2026-12-14/pm-toss-3-oil.png"
+            },
+            {
+              "brand": "맘스럽",
+              "title": "아토워시 캡슐세제, 8g, 200개입, 1개",
+              "price": 8900,
+              "originPrice": 14900,
+              "discount": 40,
+              "tag": "40% 특가 · 지금 30일 내 최저가",
+              "rating": 4.7,
+              "reviews": 28937,
+              "url": "https://toss.shopping/_m/HZT1LiM2",
+              "image": "assets/2026-12-14/thumb/pm-toss-4-capsule.jpg",
+              "card": "assets/2026-12-14/pm-toss-4-capsule.png"
+            },
+            {
+              "brand": "소소락",
+              "title": "시그니처 순살치킨, 950g, 2팩",
+              "price": 21883,
+              "originPrice": 35200,
+              "discount": 37,
+              "tag": "37% 특가 · 지금 30일 내 최저가",
+              "rating": 5.0,
+              "reviews": 60,
+              "url": "https://toss.shopping/_m/vLcDJujz",
+              "image": "assets/2026-12-14/thumb/pm-toss-5-chicken.jpg",
+              "card": "assets/2026-12-14/pm-toss-5-chicken.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "골드박스 퇴근길 특가 — 이어폰·립밤·침대패드·수납함·커피믹스 — 할인율 71~48%",
+          "items": [
+            {
+              "brand": "QCY",
+              "title": "에일리 버즈 프로 세미 인이어 ANC 블루투스 이어폰, 블루, HT10",
+              "price": 13900,
+              "originPrice": 49500,
+              "discount": 71,
+              "tag": "71% 특가 · 로켓직구",
+              "rating": 4.5,
+              "reviews": 936,
+              "url": "https://link.coupang.com/a/jtjV77eva8",
+              "image": "assets/2026-12-14/thumb/pm-cp-5-qcy.jpg",
+              "card": "assets/2026-12-14/pm-cp-5-qcy.png"
+            },
+            {
+              "brand": "립아이스",
+              "title": "매직컬러 립밤, 스트로베리, 2g, 2개",
+              "price": 4650,
+              "originPrice": 11800,
+              "discount": 60,
+              "tag": "60% 특가 · 로켓배송",
+              "rating": 5.0,
+              "reviews": 10728,
+              "url": "https://link.coupang.com/a/jtjSNz4bkG",
+              "image": "assets/2026-12-14/thumb/pm-cp-1-lipbalm.jpg",
+              "card": "assets/2026-12-14/pm-cp-1-lipbalm.png"
+            },
+            {
+              "brand": "아망떼",
+              "title": "소울메이트 장모 극세사 침대패드, 베이지",
+              "price": 20940,
+              "originPrice": 49000,
+              "discount": 57,
+              "tag": "57% 특가 · 로켓배송",
+              "rating": 5.0,
+              "reviews": 4018,
+              "url": "https://link.coupang.com/a/jtjVsZnPJB",
+              "image": "assets/2026-12-14/thumb/pm-cp-4-pad.jpg",
+              "card": "assets/2026-12-14/pm-cp-4-pad.png"
+            },
+            {
+              "brand": "키루에",
+              "title": "수납 정리함 고정형 서랍식 멀티박스, 투명",
+              "price": 29000,
+              "originPrice": 60800,
+              "discount": 52,
+              "tag": "52% 특가 · 로켓배송",
+              "rating": 5.0,
+              "reviews": 218,
+              "url": "https://link.coupang.com/a/jtjTL3mOe4",
+              "image": "assets/2026-12-14/thumb/pm-cp-2-box.jpg",
+              "card": "assets/2026-12-14/pm-cp-2-box.png"
+            },
+            {
+              "brand": "이디야",
+              "title": "더 진한 스페셜 골드블렌드 커피믹스, 12g, 100개입",
+              "price": 12930,
+              "originPrice": 24900,
+              "discount": 48,
+              "tag": "48% 특가 · 로켓배송",
+              "rating": 5.0,
+              "reviews": 1956,
+              "url": "https://link.coupang.com/a/jtjUAkdyfI",
+              "image": "assets/2026-12-14/thumb/pm-cp-3-coffee.jpg",
+              "card": "assets/2026-12-14/pm-cp-3-coffee.png"
             }
           ]
         }
