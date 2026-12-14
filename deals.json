@@ -17,6 +17,157 @@
   },
   "days": [
     {
+      "date": "2026-12-15",
+      "label": "12/15 (화)",
+      "summary": "토스쇼핑 선착순특가 5선(최대 66%) · 쿠팡 골드박스 특가 5선(최대 59%) — 07:30 출근길 회차, 개당 단가·묶음 체감가 기준",
+      "groups": [
+        {
+          "platform": "toss",
+          "platformName": "토스쇼핑",
+          "note": "출근길 특가 · 위생장갑·두부과자·쌀·초코파이·만두세트 — 1장당 12원·1kg당 4,964원 등 개당 단가 기준",
+          "items": [
+            {
+              "brand": "한예지",
+              "title": "클린터치 위생장갑, 도톰형, 200매, 4팩",
+              "price": 9900,
+              "originPrice": 29900,
+              "discount": 66,
+              "tag": "66% 특가 · 1장당 12원",
+              "rating": 4.6,
+              "reviews": 713,
+              "url": "https://toss.shopping/_m/7Ov8UoC7",
+              "image": "assets/2026-12-15/thumb/am-toss-1-glove.jpg",
+              "card": "assets/2026-12-15/am-toss-1-glove.png"
+            },
+            {
+              "brand": "오즈랜드",
+              "title": "두부과자, 40g, 12개",
+              "price": 9300,
+              "originPrice": 24000,
+              "discount": 61,
+              "tag": "61% 특가 · 1봉당 775원",
+              "rating": 4.5,
+              "reviews": 2762,
+              "url": "https://toss.shopping/_m/RM1mJYzb",
+              "image": "assets/2026-12-15/thumb/am-toss-2-tofu.jpg",
+              "card": "assets/2026-12-15/am-toss-2-tofu.png"
+            },
+            {
+              "brand": "안성마춤농협",
+              "title": "고시히카리쌀, 특등급, 10kg",
+              "price": 38140,
+              "originPrice": 89000,
+              "discount": 57,
+              "tag": "57% 특가 · 5만 860원 절약",
+              "rating": 4.7,
+              "reviews": 1845,
+              "url": "https://toss.shopping/_m/PQZCau4o",
+              "image": "assets/2026-12-15/thumb/am-toss-3-rice.jpg",
+              "card": "assets/2026-12-15/am-toss-3-rice.png"
+            },
+            {
+              "brand": "청우",
+              "title": "초코파이 찰떡, 860g",
+              "price": 9900,
+              "originPrice": 20000,
+              "discount": 50,
+              "tag": "50% 특가 · 100g당 1,151원",
+              "rating": 4.6,
+              "reviews": 5510,
+              "url": "https://toss.shopping/_m/tBbBTp8t",
+              "image": "assets/2026-12-15/thumb/am-toss-4-chocopie.jpg",
+              "card": "assets/2026-12-15/am-toss-4-chocopie.png"
+            },
+            {
+              "brand": "허만두",
+              "title": "잎새만두 1.4kg + 알찬김치 1.4kg",
+              "price": 13900,
+              "originPrice": 23900,
+              "discount": 41,
+              "tag": "41% 특가 · 1kg당 4,964원",
+              "rating": 4.4,
+              "reviews": 10135,
+              "url": "https://toss.shopping/_m/NFZeWYA1",
+              "image": "assets/2026-12-15/thumb/am-toss-5-mandu.jpg",
+              "card": "assets/2026-12-15/am-toss-5-mandu.png"
+            }
+          ]
+        },
+        {
+          "platform": "coupang",
+          "platformName": "쿠팡",
+          "note": "골드박스 출근길 특가 — 가그린·칫솔·핫팩·생수·휴지 — 1개당 307원·1병당 168원 등 개당 단가 기준",
+          "items": [
+            {
+              "brand": "가그린",
+              "title": "오리지널 구강청결제, 1.2L, 2개",
+              "price": 9720,
+              "originPrice": 23800,
+              "discount": 59,
+              "tag": "59% 특가 · 1개당 4,860원",
+              "rating": 5.0,
+              "reviews": 145582,
+              "url": "https://link.coupang.com/a/juhD90dzQO",
+              "image": "assets/2026-12-15/thumb/am-cp-1-gagrin.jpg",
+              "card": "assets/2026-12-15/am-cp-1-gagrin.png"
+            },
+            {
+              "brand": "쿤달",
+              "title": "딥클린 이중 미세모 칫솔, 16개입",
+              "price": 15210,
+              "originPrice": 35500,
+              "discount": 57,
+              "tag": "57% 특가 · 1자루당 951원",
+              "rating": 5.0,
+              "reviews": 79128,
+              "url": "https://link.coupang.com/a/juhK52WjkW",
+              "image": "assets/2026-12-15/thumb/am-cp-2-toothbrush.jpg",
+              "card": "assets/2026-12-15/am-cp-2-toothbrush.png"
+            },
+            {
+              "brand": "해피데이",
+              "title": "포켓형 핫팩, 100g, 30개",
+              "price": 9220,
+              "originPrice": 21000,
+              "discount": 56,
+              "tag": "56% 특가 · 1개당 307원",
+              "rating": 5.0,
+              "reviews": 88592,
+              "url": "https://link.coupang.com/a/juhJyK6Y8a",
+              "image": "assets/2026-12-15/thumb/am-cp-3-hotpack.jpg",
+              "card": "assets/2026-12-15/am-cp-3-hotpack.png"
+            },
+            {
+              "brand": "동원샘물",
+              "title": "무라벨 생수, 300ml, 80개",
+              "price": 13470,
+              "originPrice": 25920,
+              "discount": 48,
+              "tag": "48% 특가 · 1병당 168원",
+              "rating": 5.0,
+              "reviews": 335726,
+              "url": "https://link.coupang.com/a/juhFTiUAXk",
+              "image": "assets/2026-12-15/thumb/am-cp-4-water.jpg",
+              "card": "assets/2026-12-15/am-cp-4-water.png"
+            },
+            {
+              "brand": "리퀴드",
+              "title": "천연펄프 3겹 휴지, 30롤, 30m",
+              "price": 10640,
+              "originPrice": 18280,
+              "discount": 41,
+              "tag": "41% 특가 · 1롤당 355원",
+              "rating": 4.5,
+              "reviews": 16264,
+              "url": "https://link.coupang.com/a/juhHvFOFxI",
+              "image": "assets/2026-12-15/thumb/am-cp-5-tissue.jpg",
+              "card": "assets/2026-12-15/am-cp-5-tissue.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "label": "12/14 (월)",
       "summary": "토스쇼핑·쿠팡 골드박스 특가 — 07:30 출근길 10건 · 17:30 퇴근길 10건",
